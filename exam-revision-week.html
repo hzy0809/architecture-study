@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>系统架构设计师 · 一周复习单</title>
+  <style>
+    :root { color-scheme: light; --ink: #182c34; --muted: #465d63; --teal: #075f63; --line: #c5d6d5; --tint: #eaf3f1; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #f7f9f7; font: 1rem/1.72 "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif; }
+    main { width: min(100%, 54rem); margin: auto; padding: 2rem clamp(1rem, 5vw, 3.4rem) 4rem; background: #fff; }
+    h1, h2, h3 { line-height: 1.35; text-wrap: balance; }
+    h1 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.45rem); }
+    h1 span { display: inline-block; }
+    h2 { margin: 0 0 .6rem; font-size: 1.4rem; }
+    h3 { font-size: 1.08rem; margin: 1.05rem 0 .3rem; }
+    p, ul, ol { margin: .45rem 0; }
+    ul, ol { padding-left: 1.55rem; }
+    li { margin: .22rem 0; }
+    a { color: var(--teal); text-underline-offset: .18em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+    header p, .source { color: var(--muted); }
+    nav { display: flex; flex-wrap: wrap; gap: .25rem 1.15rem; margin-top: .8rem; font-size: .94rem; }
+    section { margin-top: 1.8rem; padding-top: 1.35rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+    blockquote { margin: .75rem 0; padding: .8rem 1rem; border-inline-start: .25rem solid var(--teal); background: var(--tint); }
+    details { margin: .6rem 0; border: 1px solid var(--line); border-radius: .4rem; }
+    summary { cursor: pointer; padding: .55rem .8rem; color: var(--teal); font-weight: 650; }
+    details[open] > summary { border-bottom: 1px solid var(--line); }
+    .fold { padding: .35rem .85rem .65rem; }
+    .week { margin: 0; }
+    .week > div { display: grid; grid-template-columns: 7.5rem 1fr; gap: .7rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+    .week dt { font-weight: 700; }
+    .week dd { margin: 0; }
+    .log { padding: .55rem .8rem; background: var(--tint); overflow-wrap: anywhere; }
+    @media (max-width: 35rem) { .week > div { display: block; } .week dd { margin-top: .2rem; } }
+    @media print { body, main { background: white; } main { width: auto; padding: 0; } nav { display: none; } h2, h3, summary { break-after: avoid; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1><span>系统架构设计师</span> <span>· 一周复习单</span></h1>
+    <p>11 月 26 日至 12 月 2 日，每天先按 30 分钟试行。考期、可用时长和近期独立作答记录尚未给出，今天先做题，再决定明天练什么。</p>
+    <nav aria-label="复习单目录"><a href="#today">今天开练</a><a href="#adjust">明天怎么选</a><a href="#week">七天安排</a><a href="#check">第七天复测</a><a href="#review">第七天调时</a></nav>
+  </header>
+
+  <section id="today">
+    <h2>今天先用 6 分钟，写下你会先改哪里</h2>
+    <p>题目取自第 10 章「动手实验 → 网站下一步应该改哪里 → 缓存命中仍排队」。题干就在下面。合上教材和笔记，先在纸上作答，课程选项留到停笔后看。</p>
+    <blockquote>票面缓存已经命中，数据库很空闲，但应用进程的请求队列持续增长，机器 CPU 饱和。</blockquote>
+    <ol>
+      <li>你会优先改动哪里，采取什么措施？</li>
+      <li>用一条题干事实解释你的选择，再排除一个看似可行的方案。</li>
+      <li>在什么可比条件下看哪个指标？出现什么结果，你会重新判断？</li>
+    </ol>
+    <p>6 分钟到就划线，保留原答。给需要猜、看提示或延时才能完成的部分作标记。</p>
+    <details id="baseline-check"><summary>停笔后再展开 · 5 分钟核对</summary><div class="fold">
+      <p>回到实验，点「缓存命中仍排队」，选择与你原答一致的方案并读反馈。再看第 10.6.4 节，印刷第 356–357 页（PDF 第 371–372 页）。<a href="dist/index.html#lesson-10/lab">打开原实验</a> · <a href="dist/index.html#page-371">教材第 371 页</a> · <a href="dist/index.html#page-372">第 372 页</a></p>
+      <p>三项各 1 分。①措施针对题中瓶颈。②引用的观测既支持决定，也能排除替代方案。③写出了可比条件、可观察指标和改判条件。分别圈出未答的小问。课程按钮判方案选择，后两项按本周的书面要求自评。</p>
+    </div></details>
+    <p><strong>接下来的 19 分钟。</strong>用 10 分钟做下方混合题甲（先答再查）。用 6 分钟为论文写下一个本人参与的项目、一项本人决定和一份能核对的产物或结果。最后 3 分钟记实际用时，并按下节规则选出明天的第一项练习。</p>
+    <details id="mix-a"><summary>综合知识 · 混合题甲</summary><div class="fold">
+      <p>先闭卷写三句，每题最多 2 分钟。三题都停笔再查页，每题补一句理由。</p>
+      <ol><li>一个验收用例找不到对应需求，应沿哪个方向检查追踪关系？</li><li>教材给定的指数可靠度条件下，MTTF 为 100 小时、MTTR 为 2 小时。MTBF 是多少？写出式子和单位。</li><li>DTO 和 DAO 各负责什么？</li></ol>
+      <details><summary>答完三题后查出处</summary><div class="fold"><p>依次对应第 5 章测验第 3 题、第 9 章第 2 题、第 13 章第 3 题。<a href="dist/index.html#page-207">追踪关系 · PDF 207</a> · <a href="dist/index.html#page-323">可靠性指标 · PDF 323</a> · <a href="dist/index.html#page-479">数据访问 · PDF 479</a>、<a href="dist/index.html#page-480">480</a></p></div></details>
+    </div></details>
+  </section>
+
+  <section id="adjust">
+    <h2>用今天的原答，决定明天的前 10 分钟</h2>
+    <p>先取在两道不同题里重复出现的错因。其次取猜对、用过提示、超过时限才答出的项，再看偶发错误。有多项时，先练导致整问丢失的那一项。</p>
+    <ul>
+      <li><strong>术语想不起来。</strong>遮住释义，从记忆写一句定义和一个例子，对照后合上重说。隔天换一种问法再试。DTO 与 DAO 混淆时可用<a href="dist/index.html#lesson-13/card-4">第 13 章闪卡</a>。</li>
+      <li><strong>能报出措施，却说不出为何适用。</strong>用三句话改写原答，说明哪条观测支持决定、哪条使替代方案靠后，以及什么结果会让你改判。再用第 7 章「独立通知」的题干写一次，之后才选方案。<a href="dist/index.html#lesson-7/lab">第 7 章情境</a></li>
+      <li><strong>猜对或靠提示。</strong>先收起选项和提示，换题重答，并解释一个干扰项为何不成立。看过提示才补出的答案另记，保留首答。</li>
+      <li><strong>理解正确但超时。</strong>找出时间耗在读题、选方案还是成文。下一道同类题先用 1 分钟圈题目动词，再在原时限内写完。若多给时间仍讲不清，回到对应的概念或案例练习。</li>
+      <li><strong>按时独立写全，也能解释。</strong>移到第 5 或第 7 天抽查。今天三问都做到，就把明天的 10 分钟给混合题里最不确定的一题。混合题也能独立讲清，就换新题。</li>
+    </ul>
+  </section>
+
+  <section id="week">
+    <h2>七天安排</h2>
+    <dl class="week">
+      <div><dt>11/26 · 首测</dt><dd>照上面的 30 分钟做，留下三问原答、混合题首答和一组真实项目事实。</dd></div>
+      <div><dt>11/27 · 综合知识</dt><dd>10 分钟修昨天排第一的错因，12 分钟跨章做混合题乙，6 分钟核对，2 分钟记录。</dd></div>
+      <div><dt>11/28 · 案例分析</dt><dd>6 分钟闭卷抽查到期项，12 分钟在第 8 章「预约平台的高峰与保密」写第 1、2 问，8 分钟对照题下的「对照参考分析」，4 分钟只改最影响判断的一句并记录。<a href="dist/index.html#lesson-8/case">进入案例</a></dd></div>
+      <div><dt>11/29 · 论文审题</dt><dd>8 分钟给建模题列三行提纲，12 分钟逐问核对并补一份真实项目依据，8 分钟复测前几天的错因，2 分钟记录。</dd></div>
+      <div><dt>11/30 · 综合知识</dt><dd>10 分钟做混合题丙，8 分钟检查理由，10 分钟给本周重复错误做一道变式或抽查已后移的技能，2 分钟记录。</dd></div>
+      <div><dt>12/01 · 论文落笔</dt><dd>8 分钟用同一真实项目给风格题重新列纲，14 分钟连续写第 3 问，6 分钟对照原题检查是否写完、是否切题，2 分钟记录。</dd></div>
+      <div><dt>12/02 · 延迟复测</dt><dd>6 分钟做保留题，5 分钟用首日尺度核对，8 分钟抽查两个先前能独立解释的点，11 分钟据实分配下周时间。</dd></div>
+    </dl>
+    <p><strong>忙日只留 8 分钟。</strong>6 分钟闭卷做一道到期题，2 分钟对照并记一行。当天省去新题、长阅读和润色。若是第七天，保留原定的陌生题和 6 分钟时限。下次从错因继续，不用补齐题量。</p>
+    <details><summary>混合题乙与丙 · 按日打开章末测验</summary><div class="fold">
+      <p>乙组各做一题。<a href="dist/index.html#lesson-2/quiz">第 2 章第 2 题</a> · <a href="dist/index.html#lesson-8/quiz">第 8 章第 4 题</a> · <a href="dist/index.html#lesson-15/quiz">第 15 章第 3 题</a></p>
+      <p>丙组各做一题。<a href="dist/index.html#lesson-2/quiz">第 2 章第 5 题</a> · <a href="dist/index.html#lesson-11/quiz">第 11 章第 1 题</a> · <a href="dist/index.html#lesson-19/quiz">第 19 章第 2 题</a></p>
+      <p>把首选和排除一项的理由落到纸上。如果页面已显示以前提交的解析，就换一道未做题，另记题号。</p>
+      <details><summary>停笔后直接查页，可跳过整章提交</summary><div class="fold">
+        <p>乙组对应 <a href="dist/index.html#page-45">PDF 45</a>、<a href="dist/index.html#page-304">304</a>、<a href="dist/index.html#page-543">543</a>。丙组对应 <a href="dist/index.html#page-75">PDF 75</a>、<a href="dist/index.html#page-386">386</a>、<a href="dist/index.html#page-698">698</a>。</p>
+      </div></details>
+    </div></details>
+    <details><summary>第 4 天 · 建模题题面</summary><div class="fold">
+      <p>用本人参与的软件开发项目作答。①概述项目和本人主要工作。②说明常用建模方法的类别、各自特点与适用范围。③说明项目采用的方法和实际效果。</p>
+      <p>每问先用一行写“要回答什么、准备用哪项事实或知识支撑”。项目效果只写能核对的观察，缺资料处写“待核”。8 分钟到先留原稿，再对照印刷 706 页。<a href="dist/index.html#page-721">教材原题与分析 · PDF 721</a></p>
+    </div></details>
+    <details><summary>第 6 天 · 架构风格题题面</summary><div class="fold">
+      <p>①概述本人参与分析设计的项目与主要工作。②解释常用架构风格的具体含义。③说明项目实际采用的风格及采用原因。</p>
+      <p>分别圈出本题与建模题末问的动词，检查同一份项目素材能否答中两题各自的要求。停笔后核对印刷 707 页，需要留存时再将事实放进课程草稿。<a href="dist/index.html#page-722">教材原题与分析 · PDF 722</a> · <a href="dist/index.html#exam-20/project">项目论文提纲</a></p>
+    </div></details>
+  </section>
+
+  <section id="check">
+    <h2>第七天才打开的复测题</h2>
+    <p>先拿空白纸，用首日的 6 分钟和相同三问作答。这次换了业务场景，仍检验能否凭题中证据作决定。计时结束前不翻旧答或课程选项。</p>
+    <details id="reserve"><summary>第 7 天 · 揭开保留题</summary><div class="fold">
+      <p>电商平台的大促压测表明，应用实例充足，但数据库慢 SQL 耗尽连接。写下优先行动，用题干证据排除一个方案，并说明在可比条件下如何检验和改判。若以前做过这题，改用下方备用题。</p>
+      <details><summary>交卷后核对保留题</summary><div class="fold"><p>第 14 章「按瓶颈改变改造顺序」中的「高峰出现慢查询」。先选与原答一致的一项，再按首日三个评分点各记 0 或 1。原书电商案例在印刷 507–508 页。<a href="dist/index.html#lesson-14/lab">进入情境</a> · <a href="dist/index.html#page-522">PDF 522</a>、<a href="dist/index.html#page-523">523</a></p></div></details>
+      <details><summary>仅在保留题已做过时启用备用题</summary><div class="fold">
+        <p>旅行公司的服务改在容器里运行后，出现了垃圾回收资源争用。团队确认旧版 Java 运行时无法识别容器的资源限制。仍按相同三问、相同时限写决定。</p>
+        <details><summary>停笔后核对备用题</summary><div class="fold"><p>第 14 章同一实验的「旧运行时无法识别容器资源」，印刷 501 页。若这题也见过，就把结果记为旧题复查，陌生题表现留待一次新情境测量。<a href="dist/index.html#lesson-14/lab">进入情境</a> · <a href="dist/index.html#page-516">PDF 516</a></p></div></details>
+      </div></details>
+    </div></details>
+  </section>
+
+  <section id="review">
+    <h2>试行一周后，用实测结果调时间</h2>
+    <p>每天收笔时，只留一行总数。记综合／案例／论文各用了几分钟，综合知识首答对了几道／新题数，案例漏了几问／应答几问，以及限时提纲、段落或整篇的完成情况。到时空白计入分母。猜对保留原分并标“猜”。用提示前先划线，提示后或超时后补对单记，保留原分。第七天用合计题数算首答正确率。</p>
+    <p>错题日志每个重要错因只占一行，重现就在原行添次数。能独立解释的正确题只进入日汇总。</p>
+    <p class="log">日期与题号｜错／猜／提示／超时及次数｜具体漏了什么 → 下次练什么｜复测日期与结果</p>
+    <p>例如「11/26 案例第 2 问｜漏答 ×1｜有方案、缺题干依据 → 换题写一句依据并排除另一方案｜12/02 待测」。</p>
+    <ul>
+      <li><strong>综合知识。</strong>先看相近用时下哪类新题首答错得多，再看猜对和借提示的数量。同一概念在两道题上失手，下周从已独立通过抽查的项目里挪出两次 10 分钟，练定义和区分题。</li>
+      <li><strong>案例分析。</strong>比较首日、末日各自的三项得分、漏问和实用分钟。选对方案仍反复漏依据，就把这两次 10 分钟给陌生案例的书面论证。能按时解释且复测通过的，只留一次晚些时候的抽查。</li>
+      <li><strong>论文。</strong>三行提纲仍漏小问，就先练 8 分钟拆题。提纲已覆盖三问，但限时段落写不完，或从未限时写过整篇时，另约一个连续时段测配速。可用本周只列过提纲的建模题，注明“熟题”。用本人项目写摘要和完整正文，外部计时器按拟参加场次的时限设置。尚未确认时可先按教材示例练 120 分钟。到点停笔，记“完／未完”、最后写到哪一问、是否完成收尾和检查。本周只做过提纲或段落时，整篇配速填“未测”。<a href="dist/index.html#page-720">教材用时示例 · 印刷 705 页／PDF 720</a></li>
+    </ul>
+    <p>多科同时失手时，先把两段时间给在不同题上重复丢问的那一项，下周再用新题判断是否继续。若实际只能稳定学 15 分钟，就按 15 分钟重排。</p>
+  </section>
+  <section>
+    <h2>省下找解析的时间</h2>
+    <p>现有章末测验要选完整章才能提交。做跨章三题时，用本单的核对页就能停在三题。若以后只改一处，可在每题选答后提供独立折叠的「查本题教材页」。用两组相近难度的陌生三题比较从停笔到找到三处依据的总分钟，并确认其他题的解析仍未展开。用实际省下的时间决定是否保留这个入口。</p>
+  </section>
+</main>
+</body>
+</html>

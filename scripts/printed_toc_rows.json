@@ -1,0 +1,3158 @@
+{
+  "source": "architecture/系统架构设计师教程（第2版）.pdf",
+  "source_sha256": "dad298c5a45faefff319bfcb3eb1b3e3366418a9e2bc1b78b050c8dd104e8939",
+  "toc_physical_pages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "row_count": 523,
+  "method": "以PDF书签作为逐栏待校样本，与印刷目录扫描逐行对照；编号黏连、错页和明显字符差异按扫描修正。英文及标点空格可能规范化，不保证版式空格逐字符还原。",
+  "rows": [
+    {
+      "number": "1",
+      "title": "绪论",
+      "printed_page": 3,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.1",
+      "title": "系统架构概述",
+      "printed_page": 3,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.1.1",
+      "title": "系统架构的定义及发展历程",
+      "printed_page": 4,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.1.2",
+      "title": "软件架构的常用分类及建模方法",
+      "printed_page": 9,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.1.3",
+      "title": "软件架构的应用场景",
+      "printed_page": 13,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.1.4",
+      "title": "软件架构的发展未来",
+      "printed_page": 13,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.2",
+      "title": "系统架构设计师概述",
+      "printed_page": 14,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.2.1",
+      "title": "架构设计师的定义、职责和任务",
+      "printed_page": 15,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.2.2",
+      "title": "架构设计师应具备的专业素质",
+      "printed_page": 16,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.2.3",
+      "title": "架构设计师的知识结构",
+      "printed_page": 17,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.3",
+      "title": "如何成为一名好的系统架构设计师",
+      "printed_page": 18,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.3.1",
+      "title": "如何衡量一名优秀架构设计师",
+      "printed_page": 18,
+      "toc_physical": 6
+    },
+    {
+      "number": "1.3.2",
+      "title": "从工程师到系统架构设计师的演化",
+      "printed_page": 20,
+      "toc_physical": 6
+    },
+    {
+      "number": "2",
+      "title": "计算机系统基础知识",
+      "printed_page": 24,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.1",
+      "title": "计算机系统概述",
+      "printed_page": 24,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.2",
+      "title": "计算机硬件",
+      "printed_page": 25,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.2.1",
+      "title": "计算机硬件组成",
+      "printed_page": 25,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.2.2",
+      "title": "处理器",
+      "printed_page": 25,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.2.3",
+      "title": "存储器",
+      "printed_page": 26,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.2.4",
+      "title": "总线",
+      "printed_page": 27,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.2.5",
+      "title": "接口",
+      "printed_page": 27,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.2.6",
+      "title": "外部设备",
+      "printed_page": 27,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3",
+      "title": "计算机软件",
+      "printed_page": 28,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3.1",
+      "title": "计算机软件概述",
+      "printed_page": 28,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3.2",
+      "title": "操作系统",
+      "printed_page": 28,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3.3",
+      "title": "数据库",
+      "printed_page": 32,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3.4",
+      "title": "文件系统",
+      "printed_page": 37,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3.5",
+      "title": "网络协议",
+      "printed_page": 41,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3.6",
+      "title": "中间件",
+      "printed_page": 41,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3.7",
+      "title": "软件构件",
+      "printed_page": 43,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.3.8",
+      "title": "应用软件",
+      "printed_page": 46,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.4",
+      "title": "嵌入式系统及软件",
+      "printed_page": 47,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.4.1",
+      "title": "嵌入式系统的组成及特点",
+      "printed_page": 47,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.4.2",
+      "title": "嵌入式系统的分类",
+      "printed_page": 49,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.4.3",
+      "title": "嵌入式软件的组成及特点",
+      "printed_page": 49,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.4.4",
+      "title": "安全攸关软件的安全性设计",
+      "printed_page": 52,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.5",
+      "title": "计算机网络",
+      "printed_page": 56,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.5.1",
+      "title": "网络的基本概念",
+      "printed_page": 56,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.5.2",
+      "title": "通信技术",
+      "printed_page": 59,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.5.3",
+      "title": "网络技术",
+      "printed_page": 63,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.5.4",
+      "title": "组网技术",
+      "printed_page": 70,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.5.5",
+      "title": "网络工程",
+      "printed_page": 75,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.6",
+      "title": "计算机语言",
+      "printed_page": 75,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.6.1",
+      "title": "计算机语言的组成",
+      "printed_page": 75,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.6.2",
+      "title": "计算机语言的分类",
+      "printed_page": 76,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.7",
+      "title": "多媒体",
+      "printed_page": 87,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.7.1",
+      "title": "多媒体概述",
+      "printed_page": 87,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.7.2",
+      "title": "多媒体系统的关键技术",
+      "printed_page": 88,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.8",
+      "title": "系统工程",
+      "printed_page": 91,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.8.1",
+      "title": "系统工程概述",
+      "printed_page": 91,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.8.2",
+      "title": "系统工程方法",
+      "printed_page": 93,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.8.3",
+      "title": "系统工程的生命周期",
+      "printed_page": 97,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.8.4",
+      "title": "基于模型的系统工程",
+      "printed_page": 100,
+      "toc_physical": 6
+    },
+    {
+      "number": "2.9",
+      "title": "系统性能",
+      "printed_page": 101,
+      "toc_physical": 7
+    },
+    {
+      "number": "2.9.1",
+      "title": "性能指标",
+      "printed_page": 101,
+      "toc_physical": 7
+    },
+    {
+      "number": "2.9.2",
+      "title": "性能计算",
+      "printed_page": 102,
+      "toc_physical": 7
+    },
+    {
+      "number": "2.9.3",
+      "title": "性能设计",
+      "printed_page": 102,
+      "toc_physical": 7
+    },
+    {
+      "number": "2.9.4",
+      "title": "性能评估",
+      "printed_page": 103,
+      "toc_physical": 7
+    },
+    {
+      "number": "3",
+      "title": "信息系统基础知识",
+      "printed_page": 105,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.1",
+      "title": "信息系统概述",
+      "printed_page": 105,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.1.1",
+      "title": "信息系统的定义",
+      "printed_page": 105,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.1.2",
+      "title": "信息系统的发展",
+      "printed_page": 106,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.1.3",
+      "title": "信息系统的分类",
+      "printed_page": 107,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.1.4",
+      "title": "信息系统的生命周期",
+      "printed_page": 109,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.1.5",
+      "title": "信息系统建设原则",
+      "printed_page": 110,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.1.6",
+      "title": "信息系统开发方法",
+      "printed_page": 112,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.2",
+      "title": "业务处理系统（TPS）",
+      "printed_page": 114,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.2.1",
+      "title": "业务处理系统的概念",
+      "printed_page": 114,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.2.2",
+      "title": "业务处理系统的功能",
+      "printed_page": 115,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.2.3",
+      "title": "业务处理系统的特点",
+      "printed_page": 118,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.3",
+      "title": "管理信息系统（MIS）",
+      "printed_page": 119,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.3.1",
+      "title": "管理信息系统的概念",
+      "printed_page": 119,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.3.2",
+      "title": "管理信息系统的功能",
+      "printed_page": 120,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.3.3",
+      "title": "管理信息系统的组成",
+      "printed_page": 121,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.4",
+      "title": "决策支持系统（DSS）",
+      "printed_page": 123,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.4.1",
+      "title": "决策支持系统的概念",
+      "printed_page": 123,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.4.2",
+      "title": "决策支持系统的功能",
+      "printed_page": 125,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.4.3",
+      "title": "决策支持系统的特点",
+      "printed_page": 126,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.4.4",
+      "title": "决策支持系统的组成",
+      "printed_page": 126,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.5",
+      "title": "专家系统（ES）",
+      "printed_page": 128,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.5.1",
+      "title": "专家系统的概念",
+      "printed_page": 128,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.5.2",
+      "title": "专家系统的特点",
+      "printed_page": 129,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.5.3",
+      "title": "专家系统的组成",
+      "printed_page": 130,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.6",
+      "title": "办公自动化系统（OAS）",
+      "printed_page": 133,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.6.1",
+      "title": "办公自动化系统的概念",
+      "printed_page": 133,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.6.2",
+      "title": "办公自动化系统的功能",
+      "printed_page": 134,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.6.3",
+      "title": "办公自动化系统的组成",
+      "printed_page": 135,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.7",
+      "title": "企业资源规划（ERP）",
+      "printed_page": 136,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.7.1",
+      "title": "企业资源规划的概念",
+      "printed_page": 136,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.7.2",
+      "title": "企业资源规划的结构",
+      "printed_page": 136,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.7.3",
+      "title": "企业资源规划的功能",
+      "printed_page": 139,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.8",
+      "title": "典型信息系统架构模型",
+      "printed_page": 139,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.8.1",
+      "title": "政府信息化与电子政务",
+      "printed_page": 139,
+      "toc_physical": 7
+    },
+    {
+      "number": "3.8.2",
+      "title": "企业信息化与电子商务",
+      "printed_page": 142,
+      "toc_physical": 7
+    },
+    {
+      "number": "4",
+      "title": "信息安全技术基础知识",
+      "printed_page": 145,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.1",
+      "title": "信息安全基础知识",
+      "printed_page": 145,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.1.1",
+      "title": "信息安全的概念",
+      "printed_page": 145,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.1.2",
+      "title": "信息存储安全",
+      "printed_page": 146,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.1.3",
+      "title": "网络安全",
+      "printed_page": 147,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.2",
+      "title": "信息系统安全的作用与意义",
+      "printed_page": 148,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.3",
+      "title": "信息安全系统的组成框架",
+      "printed_page": 149,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.3.1",
+      "title": "技术体系",
+      "printed_page": 149,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.3.2",
+      "title": "组织机构体系",
+      "printed_page": 150,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.3.3",
+      "title": "管理体系",
+      "printed_page": 150,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.4",
+      "title": "信息加解密技术",
+      "printed_page": 150,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.4.1",
+      "title": "数据加密",
+      "printed_page": 150,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.4.2",
+      "title": "对称密钥加密算法",
+      "printed_page": 151,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.4.3",
+      "title": "非对称密钥加密算法",
+      "printed_page": 152,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.5",
+      "title": "密钥管理技术",
+      "printed_page": 153,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.5.1",
+      "title": "对称密钥的分配与管理",
+      "printed_page": 153,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.5.2",
+      "title": "公钥加密体制的密钥管理",
+      "printed_page": 155,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.5.3",
+      "title": "公钥加密分配单钥密码体制的密钥",
+      "printed_page": 155,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.6",
+      "title": "访问控制及数字签名技术",
+      "printed_page": 156,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.6.1",
+      "title": "访问控制技术",
+      "printed_page": 156,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.6.2",
+      "title": "数字签名",
+      "printed_page": 158,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.7",
+      "title": "信息安全的抗攻击技术",
+      "printed_page": 160,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.7.1",
+      "title": "密钥的选择",
+      "printed_page": 160,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.7.2",
+      "title": "拒绝服务攻击与防御",
+      "printed_page": 161,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.7.3",
+      "title": "欺骗攻击与防御",
+      "printed_page": 163,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.7.4",
+      "title": "端口扫描",
+      "printed_page": 165,
+      "toc_physical": 7
+    },
+    {
+      "number": "4.7.5",
+      "title": "强化TCP/IP堆栈以抵御拒绝服务攻击",
+      "printed_page": 167,
+      "toc_physical": 8
+    },
+    {
+      "number": "4.7.6",
+      "title": "系统漏洞扫描",
+      "printed_page": 168,
+      "toc_physical": 8
+    },
+    {
+      "number": "4.8",
+      "title": "信息安全的保障体系与评估方法",
+      "printed_page": 170,
+      "toc_physical": 8
+    },
+    {
+      "number": "4.8.1",
+      "title": "计算机信息系统安全保护等级",
+      "printed_page": 170,
+      "toc_physical": 8
+    },
+    {
+      "number": "4.8.2",
+      "title": "安全风险管理",
+      "printed_page": 170,
+      "toc_physical": 8
+    },
+    {
+      "number": "5",
+      "title": "软件工程基础知识",
+      "printed_page": 175,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.1",
+      "title": "软件工程",
+      "printed_page": 175,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.1.1",
+      "title": "软件工程定义",
+      "printed_page": 175,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.1.2",
+      "title": "软件过程模型",
+      "printed_page": 176,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.1.3",
+      "title": "敏捷模型",
+      "printed_page": 179,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.1.4",
+      "title": "统一过程模型（RUP）",
+      "printed_page": 182,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.1.5",
+      "title": "软件能力成熟度模型",
+      "printed_page": 184,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.2",
+      "title": "需求工程",
+      "printed_page": 185,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.2.1",
+      "title": "需求获取",
+      "printed_page": 187,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.2.2",
+      "title": "需求变更",
+      "printed_page": 189,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.2.3",
+      "title": "需求追踪",
+      "printed_page": 192,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.3",
+      "title": "系统分析与设计",
+      "printed_page": 192,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.3.1",
+      "title": "结构化方法",
+      "printed_page": 192,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.3.2",
+      "title": "面向对象方法",
+      "printed_page": 200,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.4",
+      "title": "软件测试",
+      "printed_page": 205,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.4.1",
+      "title": "测试方法",
+      "printed_page": 205,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.4.2",
+      "title": "测试阶段",
+      "printed_page": 206,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.5",
+      "title": "净室软件工程",
+      "printed_page": 208,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.5.1",
+      "title": "理论基础",
+      "printed_page": 208,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.5.2",
+      "title": "技术手段",
+      "printed_page": 209,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.5.3",
+      "title": "应用与缺点",
+      "printed_page": 209,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.6",
+      "title": "基于构件的软件工程",
+      "printed_page": 210,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.6.1",
+      "title": "构件和构件模型",
+      "printed_page": 210,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.6.2",
+      "title": "CBSE过程",
+      "printed_page": 211,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.6.3",
+      "title": "构件组装",
+      "printed_page": 212,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.7",
+      "title": "软件项目管理",
+      "printed_page": 213,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.7.1",
+      "title": "项目管理概述",
+      "printed_page": 213,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.7.2",
+      "title": "软件进度管理",
+      "printed_page": 213,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.7.3",
+      "title": "软件配置管理",
+      "printed_page": 215,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.7.4",
+      "title": "软件质量管理",
+      "printed_page": 215,
+      "toc_physical": 8
+    },
+    {
+      "number": "5.7.5",
+      "title": "软件风险管理",
+      "printed_page": 217,
+      "toc_physical": 8
+    },
+    {
+      "number": "6",
+      "title": "数据库设计基础知识",
+      "printed_page": 218,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.1",
+      "title": "数据库基本概念",
+      "printed_page": 218,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.1.1",
+      "title": "数据库技术的发展",
+      "printed_page": 218,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.1.2",
+      "title": "数据模型",
+      "printed_page": 220,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.1.3",
+      "title": "数据库管理系统",
+      "printed_page": 221,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.1.4",
+      "title": "数据库三级模式",
+      "printed_page": 223,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.2",
+      "title": "关系数据库",
+      "printed_page": 224,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.2.1",
+      "title": "关系数据库基本概念",
+      "printed_page": 224,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.2.2",
+      "title": "关系运算",
+      "printed_page": 227,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.2.3",
+      "title": "关系数据库设计基本理论",
+      "printed_page": 231,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.3",
+      "title": "数据库设计",
+      "printed_page": 234,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.3.1",
+      "title": "数据库设计的基本步骤",
+      "printed_page": 234,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.3.2",
+      "title": "数据需求分析",
+      "printed_page": 235,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.3.3",
+      "title": "概念结构设计",
+      "printed_page": 235,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.3.4",
+      "title": "逻辑结构设计",
+      "printed_page": 237,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.3.5",
+      "title": "物理设计",
+      "printed_page": 239,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.3.6",
+      "title": "数据库实施",
+      "printed_page": 241,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.3.7",
+      "title": "数据库运行维护",
+      "printed_page": 242,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.4",
+      "title": "应用程序与数据库的交互",
+      "printed_page": 243,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.4.1",
+      "title": "库函数级别访问接口",
+      "printed_page": 243,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.4.2",
+      "title": "嵌入SQL访问接口",
+      "printed_page": 243,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.4.3",
+      "title": "通用数据接口标准",
+      "printed_page": 244,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.4.4",
+      "title": "ORM访问接口",
+      "printed_page": 245,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.5",
+      "title": "NoSQL 数据库",
+      "printed_page": 246,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.5.1",
+      "title": "分类与特点",
+      "printed_page": 246,
+      "toc_physical": 8
+    },
+    {
+      "number": "6.5.2",
+      "title": "体系框架",
+      "printed_page": 247,
+      "toc_physical": 8
+    },
+    {
+      "number": "7",
+      "title": "系统架构设计基础知识",
+      "printed_page": 248,
+      "toc_physical": 8
+    },
+    {
+      "number": "7.1",
+      "title": "软件架构概念",
+      "printed_page": 248,
+      "toc_physical": 8
+    },
+    {
+      "number": "7.1.1",
+      "title": "软件架构的定义",
+      "printed_page": 248,
+      "toc_physical": 8
+    },
+    {
+      "number": "7.1.2",
+      "title": "软件架构设计与生命周期",
+      "printed_page": 248,
+      "toc_physical": 8
+    },
+    {
+      "number": "7.1.3",
+      "title": "软件架构的重要性",
+      "printed_page": 252,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2",
+      "title": "基于架构的软件开发方法",
+      "printed_page": 254,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.1",
+      "title": "体系结构的设计方法概述",
+      "printed_page": 254,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.2",
+      "title": "概念与术语",
+      "printed_page": 254,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.3",
+      "title": "基于体系结构的开发模型",
+      "printed_page": 255,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.4",
+      "title": "体系结构需求",
+      "printed_page": 255,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.5",
+      "title": "体系结构设计",
+      "printed_page": 256,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.6",
+      "title": "体系结构文档化",
+      "printed_page": 257,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.7",
+      "title": "体系结构复审",
+      "printed_page": 257,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.8",
+      "title": "体系结构实现",
+      "printed_page": 258,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.2.9",
+      "title": "体系结构的演化",
+      "printed_page": 258,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.3",
+      "title": "软件架构风格",
+      "printed_page": 259,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.3.1",
+      "title": "软件架构风格概述",
+      "printed_page": 259,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.3.2",
+      "title": "数据流体系结构风格",
+      "printed_page": 259,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.3.3",
+      "title": "调用/返回体系结构风格",
+      "printed_page": 260,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.3.4",
+      "title": "以数据为中心的体系结构风格",
+      "printed_page": 262,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.3.5",
+      "title": "虚拟机体系结构风格",
+      "printed_page": 263,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.3.6",
+      "title": "独立构件体系结构风格",
+      "printed_page": 264,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.4",
+      "title": "软件架构复用",
+      "printed_page": 265,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.4.1",
+      "title": "软件架构复用的定义及分类",
+      "printed_page": 265,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.4.2",
+      "title": "软件架构复用的原因",
+      "printed_page": 265,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.4.3",
+      "title": "软件架构复用的对象及形式",
+      "printed_page": 265,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.4.4",
+      "title": "软件架构复用的基本过程",
+      "printed_page": 266,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.5",
+      "title": "特定领域软件体系结构",
+      "printed_page": 267,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.5.1",
+      "title": "DSSA的定义",
+      "printed_page": 267,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.5.2",
+      "title": "DSSA的基本活动",
+      "printed_page": 268,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.5.3",
+      "title": "参与DSSA的人员",
+      "printed_page": 269,
+      "toc_physical": 9
+    },
+    {
+      "number": "7.5.4",
+      "title": "DSSA的建立过程",
+      "printed_page": 269,
+      "toc_physical": 9
+    },
+    {
+      "number": "8",
+      "title": "系统质量属性与架构评估",
+      "printed_page": 271,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.1",
+      "title": "软件系统质量属性",
+      "printed_page": 271,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.1.1",
+      "title": "质量属性概念",
+      "printed_page": 271,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.1.2",
+      "title": "面向架构评估的质量属性",
+      "printed_page": 272,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.1.3",
+      "title": "质量属性场景描述",
+      "printed_page": 274,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.2",
+      "title": "系统架构评估",
+      "printed_page": 277,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.2.1",
+      "title": "系统架构评估中的重要概念",
+      "printed_page": 278,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.2.2",
+      "title": "系统架构评估方法",
+      "printed_page": 279,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.3",
+      "title": "ATAM 方法架构评估实践",
+      "printed_page": 289,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.3.1",
+      "title": "阶段1——演示（Presentation）",
+      "printed_page": 289,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.3.2",
+      "title": "阶段2——调查和分析",
+      "printed_page": 292,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.3.3",
+      "title": "阶段3——测试",
+      "printed_page": 299,
+      "toc_physical": 9
+    },
+    {
+      "number": "8.3.4",
+      "title": "阶段4——报告ATAM",
+      "printed_page": 304,
+      "toc_physical": 9
+    },
+    {
+      "number": "9",
+      "title": "软件可靠性基础知识",
+      "printed_page": 305,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.1",
+      "title": "软件可靠性基本概念",
+      "printed_page": 305,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.1.1",
+      "title": "软件可靠性定义",
+      "printed_page": 305,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.1.2",
+      "title": "软件可靠性的定量描述",
+      "printed_page": 307,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.1.3",
+      "title": "可靠性目标",
+      "printed_page": 309,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.1.4",
+      "title": "可靠性测试的意义",
+      "printed_page": 310,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.1.5",
+      "title": "广义的可靠性测试与狭义的可靠性测试",
+      "printed_page": 311,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.2",
+      "title": "软件可靠性建模",
+      "printed_page": 312,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.2.1",
+      "title": "影响软件可靠性的因素",
+      "printed_page": 312,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.2.2",
+      "title": "软件可靠性的建模方法",
+      "printed_page": 312,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.2.3",
+      "title": "软件的可靠性模型分类",
+      "printed_page": 314,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.3",
+      "title": "软件可靠性管理",
+      "printed_page": 316,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.4",
+      "title": "软件可靠性设计",
+      "printed_page": 318,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.4.1",
+      "title": "容错设计技术",
+      "printed_page": 319,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.4.2",
+      "title": "检错技术",
+      "printed_page": 320,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.4.3",
+      "title": "降低复杂度设计",
+      "printed_page": 320,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.4.4",
+      "title": "系统配置技术",
+      "printed_page": 321,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.5",
+      "title": "软件可靠性测试",
+      "printed_page": 322,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.5.1",
+      "title": "软件可靠性测试概述",
+      "printed_page": 322,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.5.2",
+      "title": "定义软件运行剖面",
+      "printed_page": 322,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.5.3",
+      "title": "可靠性测试用例设计",
+      "printed_page": 323,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.5.4",
+      "title": "可靠性测试的实施",
+      "printed_page": 324,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.6",
+      "title": "软件可靠性评价",
+      "printed_page": 326,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.6.1",
+      "title": "软件可靠性评价概述",
+      "printed_page": 326,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.6.2",
+      "title": "怎样选择可靠性模型",
+      "printed_page": 326,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.6.3",
+      "title": "可靠性数据的收集",
+      "printed_page": 327,
+      "toc_physical": 9
+    },
+    {
+      "number": "9.6.4",
+      "title": "软件可靠性的评估和预测",
+      "printed_page": 328,
+      "toc_physical": 10
+    },
+    {
+      "number": "10",
+      "title": "软件架构的演化和维护",
+      "printed_page": 330,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.1",
+      "title": "软件架构演化和定义的关系",
+      "printed_page": 330,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.1.1",
+      "title": "演化的重要性",
+      "printed_page": 330,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.1.2",
+      "title": "演化和定义的关系",
+      "printed_page": 331,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.2",
+      "title": "面向对象软件架构演化过程",
+      "printed_page": 331,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.2.1",
+      "title": "对象演化",
+      "printed_page": 331,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.2.2",
+      "title": "消息演化",
+      "printed_page": 332,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.2.3",
+      "title": "复合片段演化",
+      "printed_page": 334,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.2.4",
+      "title": "约束演化",
+      "printed_page": 336,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.3",
+      "title": "软件架构演化方式的分类",
+      "printed_page": 336,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.3.1",
+      "title": "软件架构演化时期",
+      "printed_page": 336,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.3.2",
+      "title": "软件架构静态演化",
+      "printed_page": 337,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.3.3",
+      "title": "软件架构动态演化",
+      "printed_page": 340,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.4",
+      "title": "软件架构演化原则",
+      "printed_page": 347,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.5",
+      "title": "软件架构演化评估方法",
+      "printed_page": 351,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.5.1",
+      "title": "演化过程已知的评估",
+      "printed_page": 351,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.5.2",
+      "title": "演化过程未知的评估",
+      "printed_page": 354,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6",
+      "title": "大型网站系统架构演化实例",
+      "printed_page": 354,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.1",
+      "title": "第一阶段：单体架构",
+      "printed_page": 355,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.2",
+      "title": "第二阶段：垂直架构",
+      "printed_page": 355,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.3",
+      "title": "第三阶段：使用缓存改善网站性能",
+      "printed_page": 355,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.4",
+      "title": "第四阶段：使用服务集群改善网站并发处理能力",
+      "printed_page": 356,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.5",
+      "title": "第五阶段：数据库读写分离",
+      "printed_page": 357,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.6",
+      "title": "第六阶段：使用反向代理和CDN 加速网站响应",
+      "printed_page": 358,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.7",
+      "title": "第七阶段：使用分布式文件系统和分布式数据库系统",
+      "printed_page": 359,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.8",
+      "title": "第八阶段：使用NoSQL和搜索引擎",
+      "printed_page": 359,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.9",
+      "title": "第九阶段：业务拆分",
+      "printed_page": 360,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.6.10",
+      "title": "第十阶段：分布式服务",
+      "printed_page": 361,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.7",
+      "title": "软件架构维护",
+      "printed_page": 362,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.7.1",
+      "title": "软件架构知识管理",
+      "printed_page": 362,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.7.2",
+      "title": "软件架构修改管理",
+      "printed_page": 363,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.7.3",
+      "title": "软件架构版本管理",
+      "printed_page": 363,
+      "toc_physical": 10
+    },
+    {
+      "number": "10.7.4",
+      "title": "软件架构可维护性度量实践",
+      "printed_page": 364,
+      "toc_physical": 10
+    },
+    {
+      "number": "11",
+      "title": "未来信息综合技术",
+      "printed_page": 369,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.1",
+      "title": "信息物理系统技术概述",
+      "printed_page": 369,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.1.1",
+      "title": "信息物理系统的概念",
+      "printed_page": 369,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.1.2",
+      "title": "CPS的实现",
+      "printed_page": 370,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.1.3",
+      "title": "信息物理系统的建设和应用",
+      "printed_page": 372,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.2",
+      "title": "人工智能技术概述",
+      "printed_page": 374,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.2.1",
+      "title": "人工智能的概念",
+      "printed_page": 374,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.2.2",
+      "title": "人工智能的发展历程",
+      "printed_page": 375,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.2.3",
+      "title": "人工智能关键技术",
+      "printed_page": 376,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.3",
+      "title": "机器人技术概述",
+      "printed_page": 380,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.3.1",
+      "title": "机器人的概念",
+      "printed_page": 380,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.3.2",
+      "title": "机器人的定义和发展历程",
+      "printed_page": 380,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.3.3",
+      "title": "机器人4.0的核心技术",
+      "printed_page": 381,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.3.4",
+      "title": "机器人的分类",
+      "printed_page": 383,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.4",
+      "title": "边缘计算概述",
+      "printed_page": 384,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.4.1",
+      "title": "边缘计算概念",
+      "printed_page": 384,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.4.2",
+      "title": "边缘计算的定义",
+      "printed_page": 385,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.4.3",
+      "title": "边缘计算的特点",
+      "printed_page": 386,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.4.4",
+      "title": "边云协同",
+      "printed_page": 386,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.4.5",
+      "title": "边缘计算的安全",
+      "printed_page": 387,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.4.6",
+      "title": "边缘计算应用场合",
+      "printed_page": 388,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.5",
+      "title": "数字孪生体技术概述",
+      "printed_page": 390,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.5.1",
+      "title": "数字孪生体发展历程",
+      "printed_page": 390,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.5.2",
+      "title": "数字孪生体的定义",
+      "printed_page": 391,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.5.3",
+      "title": "数字孪生体的关键技术",
+      "printed_page": 392,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.5.4",
+      "title": "数字孪生体的应用",
+      "printed_page": 393,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.6",
+      "title": "云计算和大数据技术概述",
+      "printed_page": 394,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.6.1",
+      "title": "云计算技术概述",
+      "printed_page": 395,
+      "toc_physical": 10
+    },
+    {
+      "number": "11.6.2",
+      "title": "大数据技术概述",
+      "printed_page": 398,
+      "toc_physical": 10
+    },
+    {
+      "number": "12",
+      "title": "信息系统架构设计理论与实践",
+      "printed_page": 405,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.1",
+      "title": "信息系统架构基本概念及发展",
+      "printed_page": 405,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.1.1",
+      "title": "信息系统架构的概述",
+      "printed_page": 405,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.1.2",
+      "title": "信息系统架构的发展",
+      "printed_page": 406,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.1.3",
+      "title": "信息系统架构的定义",
+      "printed_page": 406,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.2",
+      "title": "信息系统架构",
+      "printed_page": 408,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.2.1",
+      "title": "架构风格",
+      "printed_page": 408,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.2.2",
+      "title": "信息系统架构分类",
+      "printed_page": 408,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.2.3",
+      "title": "信息系统架构的一般原理",
+      "printed_page": 410,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.2.4",
+      "title": "信息系统常用4种架构模型",
+      "printed_page": 411,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.2.5",
+      "title": "企业信息系统的总体框架",
+      "printed_page": 415,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.3",
+      "title": "信息系统架构设计方法",
+      "printed_page": 417,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.3.1",
+      "title": "ADM架构开发方法",
+      "printed_page": 417,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.3.2",
+      "title": "信息化总体架构方法",
+      "printed_page": 433,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.4",
+      "title": "信息系统架构案例分析",
+      "printed_page": 438,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.4.1",
+      "title": "价值驱动的体系结构——连接产品策略与体系结构",
+      "printed_page": 438,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.4.2",
+      "title": "Web服务在HL7上的应用——Web服务基础实现框架",
+      "printed_page": 441,
+      "toc_physical": 11
+    },
+    {
+      "number": "12.4.3",
+      "title": "以服务为中心的企业整合",
+      "printed_page": 446,
+      "toc_physical": 11
+    },
+    {
+      "number": "13",
+      "title": "层次式架构设计理论与实践",
+      "printed_page": 451,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.1",
+      "title": "层次式体系结构概述",
+      "printed_page": 451,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.2",
+      "title": "表现层框架设计",
+      "printed_page": 453,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.2.1",
+      "title": "表现层设计模式",
+      "printed_page": 453,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.2.2",
+      "title": "使用XML设计表现层，统一Web Form与 Windows Form的外观",
+      "printed_page": 455,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.2.3",
+      "title": "表现层中UIP设计思想",
+      "printed_page": 456,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.2.4",
+      "title": "表现层动态生成设计思想",
+      "printed_page": 458,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.3",
+      "title": "中间层架构设计",
+      "printed_page": 458,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.3.1",
+      "title": "业务逻辑层组件设计",
+      "printed_page": 458,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.3.2",
+      "title": "业务逻辑层工作流设计",
+      "printed_page": 459,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.3.3",
+      "title": "业务逻辑层实体设计",
+      "printed_page": 460,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.3.4",
+      "title": "业务逻辑层框架",
+      "printed_page": 463,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.4",
+      "title": "数据访问层设计",
+      "printed_page": 464,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.4.1",
+      "title": "5种数据访问模式",
+      "printed_page": 464,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.4.2",
+      "title": "工厂模式在数据访问层应用",
+      "printed_page": 466,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.4.3",
+      "title": "ORM、Hibernate与CMP2.0设计思想",
+      "printed_page": 469,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.4.4",
+      "title": "灵活运用XML Schema",
+      "printed_page": 470,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.4.5",
+      "title": "事务处理设计",
+      "printed_page": 471,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.4.6",
+      "title": "连接对象管理设计",
+      "printed_page": 473,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.5",
+      "title": "数据架构规划与设计",
+      "printed_page": 473,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.5.1",
+      "title": "数据库设计与类的设计融合",
+      "printed_page": 473,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.5.2",
+      "title": "数据库设计与XML设计融合",
+      "printed_page": 474,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.6",
+      "title": "物联网层次架构设计",
+      "printed_page": 475,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.7",
+      "title": "层次式架构案例分析",
+      "printed_page": 476,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.7.1",
+      "title": "电子商务网站（网上商店PetShop）",
+      "printed_page": 476,
+      "toc_physical": 11
+    },
+    {
+      "number": "13.7.2",
+      "title": "基于物联网架构的电子小票服务系统",
+      "printed_page": 480,
+      "toc_physical": 11
+    },
+    {
+      "number": "14",
+      "title": "云原生架构设计理论与实践",
+      "printed_page": 482,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.1",
+      "title": "云原生架构产生背景",
+      "printed_page": 482,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.2",
+      "title": "云原生架构内涵",
+      "printed_page": 484,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.2.1",
+      "title": "云原生架构定义",
+      "printed_page": 484,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.2.2",
+      "title": "云原生架构原则",
+      "printed_page": 486,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.2.3",
+      "title": "主要架构模式",
+      "printed_page": 488,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.2.4",
+      "title": "典型的云原生架构反模式",
+      "printed_page": 491,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.3",
+      "title": "云原生架构相关技术",
+      "printed_page": 492,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.3.1",
+      "title": "容器技术",
+      "printed_page": 492,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.3.2",
+      "title": "云原生微服务",
+      "printed_page": 494,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.3.3",
+      "title": "无服务器技术",
+      "printed_page": 496,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.3.4",
+      "title": "服务网格",
+      "printed_page": 498,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.4",
+      "title": "云原生架构案例分析",
+      "printed_page": 500,
+      "toc_physical": 11
+    },
+    {
+      "number": "14.4.1",
+      "title": "某旅行公司云原生改造",
+      "printed_page": 500,
+      "toc_physical": 12
+    },
+    {
+      "number": "14.4.2",
+      "title": "云原生技术助力某汽车公司数字化转型实践",
+      "printed_page": 502,
+      "toc_physical": 12
+    },
+    {
+      "number": "14.4.3",
+      "title": "某快递公司核心业务系统云原生改造",
+      "printed_page": 504,
+      "toc_physical": 12
+    },
+    {
+      "number": "14.4.4",
+      "title": "某电商业务云原生改造",
+      "printed_page": 507,
+      "toc_physical": 12
+    },
+    {
+      "number": "14.4.5",
+      "title": "某体育用品公司基于云原生架构的业务中台构建",
+      "printed_page": 508,
+      "toc_physical": 12
+    },
+    {
+      "number": "15",
+      "title": "面向服务架构设计理论与实践",
+      "printed_page": 512,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.1",
+      "title": "SOA 的相关概念",
+      "printed_page": 512,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.1.1",
+      "title": "SOA的定义",
+      "printed_page": 512,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.1.2",
+      "title": "业务流程与BPEL",
+      "printed_page": 512,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.2",
+      "title": "SOA 的发展历史",
+      "printed_page": 513,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.2.1",
+      "title": "SOA的发展历史",
+      "printed_page": 513,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.2.2",
+      "title": "国内SOA的发展现状与国外对比",
+      "printed_page": 514,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.2.3",
+      "title": "SOA的微服务化发展",
+      "printed_page": 515,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.3",
+      "title": "SOA 的参考架构",
+      "printed_page": 516,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.4",
+      "title": "SOA 主要协议和规范",
+      "printed_page": 521,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.4.1",
+      "title": "UDDI协议",
+      "printed_page": 522,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.4.2",
+      "title": "WSDL规范",
+      "printed_page": 522,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.4.3",
+      "title": "SOAP协议",
+      "printed_page": 523,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.4.4",
+      "title": "REST规范",
+      "printed_page": 524,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.5",
+      "title": "SOA 设计的标准要求",
+      "printed_page": 525,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.5.1",
+      "title": "文档标准化",
+      "printed_page": 525,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.5.2",
+      "title": "通信协议标准",
+      "printed_page": 525,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.5.3",
+      "title": "应用程序统一登记与集成",
+      "printed_page": 525,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.5.4",
+      "title": "服务质量 （QoS）",
+      "printed_page": 525,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.6",
+      "title": "SOA 的作用",
+      "printed_page": 526,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.7",
+      "title": "SOA 的设计原则",
+      "printed_page": 527,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.8",
+      "title": "SOA 的设计模式",
+      "printed_page": 528,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.8.1",
+      "title": "服务注册表模式",
+      "printed_page": 528,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.8.2",
+      "title": "企业服务总线模式",
+      "printed_page": 529,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.8.3",
+      "title": "案例研究",
+      "printed_page": 530,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.8.4",
+      "title": "微服务模式",
+      "printed_page": 531,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.9",
+      "title": "构建 SOA 架构时应该注意的问题",
+      "printed_page": 534,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.9.1",
+      "title": "原有系统架构中的集成需求",
+      "printed_page": 534,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.9.2",
+      "title": "服务粒度的控制以及无状态服务的设计",
+      "printed_page": 535,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.10",
+      "title": "SOA实施的过程",
+      "printed_page": 536,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.10.1",
+      "title": "选择SOA解决方案",
+      "printed_page": 536,
+      "toc_physical": 12
+    },
+    {
+      "number": "15.10.2",
+      "title": "业务流程分析",
+      "printed_page": 537,
+      "toc_physical": 12
+    },
+    {
+      "number": "16",
+      "title": "嵌入式系统架构设计理论与实践",
+      "printed_page": 541,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.1",
+      "title": "嵌入式系统概述",
+      "printed_page": 541,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.1.1",
+      "title": "嵌入式系统发展历程",
+      "printed_page": 541,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.1.2",
+      "title": "嵌入式系统硬件体系结构",
+      "printed_page": 541,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.1.3",
+      "title": "嵌入式软件架构概述",
+      "printed_page": 548,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.2",
+      "title": "嵌入式系统软件架构原理与特征",
+      "printed_page": 550,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.2.1",
+      "title": "两种典型的嵌入式系统架构模式",
+      "printed_page": 550,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.2.2",
+      "title": "嵌入式操作系统",
+      "printed_page": 551,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.2.3",
+      "title": "嵌入式数据库",
+      "printed_page": 565,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.2.4",
+      "title": "嵌入式中间件",
+      "printed_page": 573,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.2.5",
+      "title": "嵌入式系统软件开发环境",
+      "printed_page": 578,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.3",
+      "title": "嵌入式系统软件架构设计方法",
+      "printed_page": 583,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.3.1",
+      "title": "基于架构的软件设计开发方法的应用",
+      "printed_page": 583,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.3.2",
+      "title": "属性驱动的软件设计方法",
+      "printed_page": 583,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.3.3",
+      "title": "实时系统设计方法",
+      "printed_page": 587,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.4",
+      "title": "嵌入式系统软件架构案例分析",
+      "printed_page": 590,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.4.1",
+      "title": "鸿蒙操作系统架构案例分析",
+      "printed_page": 590,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.4.2",
+      "title": "面向安全攸关系统的跨领域 GENESYS系统架构案例分析",
+      "printed_page": 593,
+      "toc_physical": 12
+    },
+    {
+      "number": "16.4.3",
+      "title": "物联网操作系统软件架构案例分析",
+      "printed_page": 597,
+      "toc_physical": 12
+    },
+    {
+      "number": "17",
+      "title": "通信系统架构设计理论与实践",
+      "printed_page": 599,
+      "toc_physical": 12
+    },
+    {
+      "number": "17.1",
+      "title": "通信系统概述",
+      "printed_page": 599,
+      "toc_physical": 12
+    },
+    {
+      "number": "17.2",
+      "title": "通信系统网络架构",
+      "printed_page": 599,
+      "toc_physical": 12
+    },
+    {
+      "number": "17.2.1",
+      "title": "局域网网络架构",
+      "printed_page": 599,
+      "toc_physical": 12
+    },
+    {
+      "number": "17.2.2",
+      "title": "广域网网络架构",
+      "printed_page": 603,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.2.3",
+      "title": "移动通信网网络架构",
+      "printed_page": 607,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.2.4",
+      "title": "存储网络架构",
+      "printed_page": 609,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.2.5",
+      "title": "软件定义网络架构",
+      "printed_page": 611,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.3",
+      "title": "网络构建关键技术",
+      "printed_page": 612,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.3.1",
+      "title": "网络高可用设计",
+      "printed_page": 612,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.3.2",
+      "title": "IPv4与IPv6融合组网技术",
+      "printed_page": 614,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.3.3",
+      "title": "SDN技术",
+      "printed_page": 616,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.4",
+      "title": "网络构建和设计方法",
+      "printed_page": 617,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.4.1",
+      "title": "网络需求分析",
+      "printed_page": 617,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.4.2",
+      "title": "网络技术遴选及设计",
+      "printed_page": 618,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.4.3",
+      "title": "网络安全",
+      "printed_page": 622,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.4.4",
+      "title": "绿色网络设计方法",
+      "printed_page": 624,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.5",
+      "title": "通信网络构建案例分析",
+      "printed_page": 626,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.5.1",
+      "title": "高可用网络构建分析",
+      "printed_page": 626,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.5.2",
+      "title": "园区网双栈构建分析",
+      "printed_page": 630,
+      "toc_physical": 13
+    },
+    {
+      "number": "17.5.3",
+      "title": "5G网络应用",
+      "printed_page": 631,
+      "toc_physical": 13
+    },
+    {
+      "number": "18",
+      "title": "安全架构设计理论与实践",
+      "printed_page": 633,
+      "toc_physical": 13,
+      "note": "目录扫描中章号后有小白点，无法断定为标点或扫描瑕疵；标题采用正文首页文字。"
+    },
+    {
+      "number": "18.1",
+      "title": "安全架构概述",
+      "printed_page": 633,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.1.1",
+      "title": "信息安全面临的威胁",
+      "printed_page": 633,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.1.2",
+      "title": "安全架构的定义和范围",
+      "printed_page": 635,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.1.3",
+      "title": "与信息安全相关的国内外标准及组织",
+      "printed_page": 635,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.2",
+      "title": "安全模型",
+      "printed_page": 638,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.2.1",
+      "title": "状态机模型",
+      "printed_page": 639,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.2.2",
+      "title": "Bell-LaPadula模型",
+      "printed_page": 640,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.2.3",
+      "title": "Biba模型",
+      "printed_page": 641,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.2.4",
+      "title": "Clark-Wilson模型",
+      "printed_page": 642,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.2.5",
+      "title": "Chinese Wall模型",
+      "printed_page": 643,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.3",
+      "title": "系统安全体系架构规划框架",
+      "printed_page": 644,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.3.1",
+      "title": "安全技术体系架构",
+      "printed_page": 644,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.3.2",
+      "title": "信息系统安全体系规划",
+      "printed_page": 645,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.3.3",
+      "title": "信息系统安全规划框架",
+      "printed_page": 646,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.4",
+      "title": "信息安全整体架构设计（WPDRRC 模型）",
+      "printed_page": 648,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.4.1",
+      "title": "WPDRRC信息安全体系架构模型",
+      "printed_page": 648,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.4.2",
+      "title": "信息安全体系架构设计",
+      "printed_page": 649,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.5",
+      "title": "网络安全体系架构设计",
+      "printed_page": 653,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.5.1",
+      "title": "OSI的安全体系架构概述",
+      "printed_page": 653,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.5.2",
+      "title": "认证框架",
+      "printed_page": 656,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.5.3",
+      "title": "访问控制框架",
+      "printed_page": 657,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.5.4",
+      "title": "机密性框架",
+      "printed_page": 658,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.5.5",
+      "title": "完整性框架",
+      "printed_page": 659,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.5.6",
+      "title": "抗抵赖框架",
+      "printed_page": 659,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.6",
+      "title": "数据库系统的安全设计",
+      "printed_page": 661,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.6.1",
+      "title": "数据库安全设计的评估标准",
+      "printed_page": 661,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.6.2",
+      "title": "数据库的完整性设计",
+      "printed_page": 662,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.7",
+      "title": "系统架构的脆弱性分析",
+      "printed_page": 664,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.7.1",
+      "title": "概述",
+      "printed_page": 664,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.7.2",
+      "title": "软件脆弱性",
+      "printed_page": 665,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.7.3",
+      "title": "典型软件架构的脆弱性分析",
+      "printed_page": 668,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.8",
+      "title": "安全架构设计案例分析",
+      "printed_page": 671,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.8.1",
+      "title": "电子商务系统的安全性设计",
+      "printed_page": 671,
+      "toc_physical": 13
+    },
+    {
+      "number": "18.8.2",
+      "title": "基于混合云的工业安全架构设计",
+      "printed_page": 674,
+      "toc_physical": 13
+    },
+    {
+      "number": "19",
+      "title": "大数据架构设计理论与实践",
+      "printed_page": 676,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.1",
+      "title": "传统数据处理系统存在的问题",
+      "printed_page": 676,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.2",
+      "title": "大数据处理系统架构分析",
+      "printed_page": 678,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.2.1",
+      "title": "大数据处理系统面临挑战",
+      "printed_page": 678,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.2.2",
+      "title": "大数据处理系统架构特征",
+      "printed_page": 679,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.3",
+      "title": "Lambda 架构",
+      "printed_page": 680,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.3.1",
+      "title": "Lambda架构对大数据处理系统的理解",
+      "printed_page": 680,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.3.2",
+      "title": "Lambda架构应用场景",
+      "printed_page": 680,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.3.3",
+      "title": "Lambda架构介绍",
+      "printed_page": 681,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.3.4",
+      "title": "Lambda架构的实现",
+      "printed_page": 684,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.3.5",
+      "title": "Lambda架构优缺点",
+      "printed_page": 685,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.3.6",
+      "title": "Lambda与其他架构模式对比",
+      "printed_page": 685,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.4",
+      "title": "Kappa 架构",
+      "printed_page": 686,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.4.1",
+      "title": "Kappa架构下对大数据处理系统的理解",
+      "printed_page": 686,
+      "toc_physical": 13
+    },
+    {
+      "number": "19.4.2",
+      "title": "Kappa架构介绍",
+      "printed_page": 687,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.4.3",
+      "title": "Kappa架构的实现",
+      "printed_page": 688,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.4.4",
+      "title": "Kappa架构的优缺点",
+      "printed_page": 688,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.4.5",
+      "title": "常见Kappa架构变形",
+      "printed_page": 689,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.5",
+      "title": "Lambda 架构与 Kappa 架构的对比和设计选择",
+      "printed_page": 690,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.5.1",
+      "title": "Lambda架构与Kappa架构的特性对比",
+      "printed_page": 690,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.5.2",
+      "title": "Lambda架构与Kappa架构的设计选择",
+      "printed_page": 692,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.6",
+      "title": "大数据架构设计案例分析",
+      "printed_page": 692,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.6.1",
+      "title": "Lambda架构在某网奥运中的大数据应用",
+      "printed_page": 692,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.6.2",
+      "title": "Lambda架构在某网广告平台的应用与演进",
+      "printed_page": 694,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.6.3",
+      "title": "某证券公司大数据系统",
+      "printed_page": 697,
+      "toc_physical": 14
+    },
+    {
+      "number": "19.6.4",
+      "title": "某电商智能决策大数据系统",
+      "printed_page": 699,
+      "toc_physical": 14
+    },
+    {
+      "number": "20",
+      "title": "系统架构设计师论文写作要点",
+      "printed_page": 702,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.1",
+      "title": "写作注意事项",
+      "printed_page": 702,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.1.1",
+      "title": "做好准备工作",
+      "printed_page": 702,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.1.2",
+      "title": "论文写作格式",
+      "printed_page": 703,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.2",
+      "title": "如何解答试题",
+      "printed_page": 704,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.2.1",
+      "title": "论文解答步骤",
+      "printed_page": 705,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.2.2",
+      "title": "论文解答实例",
+      "printed_page": 705,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.3",
+      "title": "论文写作方法",
+      "printed_page": 708,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.3.1",
+      "title": "如何写好摘要",
+      "printed_page": 708,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.3.2",
+      "title": "如何写好正文",
+      "printed_page": 709,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.3.3",
+      "title": "摘要和正文的关系",
+      "printed_page": 711,
+      "toc_physical": 14
+    },
+    {
+      "number": "20.4",
+      "title": "常见问题及解决办法",
+      "printed_page": 711,
+      "toc_physical": 14
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+.act-root {
+  --act-ink: var(--ink);
+  --act-muted: var(--muted);
+  --act-line: var(--rule);
+  --act-accent: var(--accent);
+  --act-wash: var(--accent-soft);
+  color: var(--act-ink);
+  display: grid;
+  gap: 1.1rem;
+  line-height: 1.65;
+  min-width: 0;
+}
+.act-root *,
+.act-root *::before,
+.act-root *::after {
+  box-sizing: border-box;
+}
+.act-root button,
+.act-root input {
+  font: inherit;
+}
+.act-root button {
+  cursor: pointer;
+}
+.act-root button:focus-visible,
+.act-root input:focus-visible,
+.act-svg-node:focus-visible {
+  outline: 3px solid #df9e4a;
+  outline-offset: 3px;
+}
+.act-lab,
+.act-study {
+  background: var(--surface);
+  border: 1px solid var(--act-line);
+  border-radius: 18px;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  min-width: 0;
+}
+.act-root h3 {
+  color: var(--ink);
+  font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+  line-height: 1.3;
+  margin: 0.35rem 0 0.65rem;
+}
+.act-root h4 {
+  font-size: 1.1rem;
+  margin: 0 0 0.4rem;
+}
+.act-root p {
+  margin: 0.5rem 0 0.8rem;
+}
+.act-small {
+  color: var(--act-muted);
+  font-size: 0.86rem;
+}
+.act-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.85rem 0;
+}
+.act-toggle button,
+.act-choices button {
+  background: var(--surface-soft);
+  border: 1px solid var(--rule-strong);
+  border-radius: 9px;
+  color: var(--ink);
+  padding: 0.48rem 0.8rem;
+  text-align: left;
+}
+.act-toggle button[aria-pressed="true"],
+.act-choices button[aria-pressed="true"] {
+  background: var(--button-bg);
+  border-color: var(--button-bg);
+  color: var(--button-ink);
+}
+.act-diagram {
+  background: var(--surface-soft);
+  border: 1px solid var(--act-line);
+  border-radius: 14px;
+  display: block;
+  margin: 1rem 0;
+  max-width: 100%;
+  width: 100%;
+}
+.act-edge {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.act-edge-label {
+  fill: var(--muted);
+  font-size: 14px;
+}
+.act-svg-node {
+  cursor: pointer;
+}
+.act-svg-node rect {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+.act-svg-node text {
+  fill: var(--ink);
+  font-size: 16px;
+  pointer-events: none;
+}
+.act-svg-node.is-selected rect {
+  fill: var(--button-bg);
+  stroke: var(--button-bg);
+}
+.act-svg-node.is-selected text {
+  fill: var(--button-ink);
+}
+.act-insight,
+.act-scenario {
+  background: var(--act-wash);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  margin: 1rem 0;
+  padding: 0.8rem 1rem;
+}
+.act-insight p,
+.act-scenario p {
+  margin: 0.25rem 0 0;
+}
+.act-comparison {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0 0.5rem;
+}
+.act-comparison caption {
+  text-align: left;
+  font-weight: 700;
+  padding-bottom: 0.6rem;
+}
+.act-comparison th,
+.act-comparison td {
+  padding: 0.6rem;
+  border-bottom: 1px solid var(--act-line);
+  text-align: left;
+  vertical-align: top;
+}
+.act-comparison thead {
+  background: var(--surface-soft);
+}
+.act-comparison tbody th {
+  width: 23%;
+}
+.act-reference {
+  background: transparent;
+  border: 0;
+  color: var(--accent-ink);
+  font-size: 0.83rem !important;
+  padding: 0.2rem 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.act-control-grid,
+.act-quality-grid,
+.act-input-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 1rem 0;
+}
+.act-label,
+.act-quality-grid span,
+.act-scenario span {
+  color: var(--act-muted);
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.act-checkbox {
+  align-items: center;
+  display: flex;
+  gap: 0.5rem;
+}
+.act-quality-grid > div {
+  background: var(--surface-soft);
+  border: 1px solid var(--act-line);
+  border-radius: 12px;
+  padding: 0.85rem;
+}
+.act-quality-grid strong {
+  color: var(--accent-ink);
+  display: block;
+  font-size: 1.1rem;
+  margin-top: 0.3rem;
+}
+.act-quality-grid p {
+  color: var(--act-muted);
+  font-size: 0.87rem;
+  margin-bottom: 0;
+}
+.act-input-grid label,
+.act-search {
+  color: var(--muted);
+  display: grid;
+  font-size: 0.88rem;
+  font-weight: 650;
+  gap: 0.35rem;
+}
+.act-input-grid input,
+.act-search input {
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  color: var(--act-ink);
+  min-width: 0;
+  padding: 0.6rem 0.7rem;
+  width: 100%;
+}
+.act-result {
+  background: #224f43;
+  border-radius: 12px;
+  color: #eefbf2;
+  padding: 1rem 1.2rem;
+}
+.act-result span {
+  display: block;
+  font-size: 0.92rem;
+}
+.act-result strong {
+  display: block;
+  font-size: 1.8rem;
+  line-height: 1.35;
+}
+.act-result small {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.act-result p {
+  margin-bottom: 0;
+}
+.act-divider {
+  border-top: 1px solid var(--act-line);
+  margin: 1.4rem 0;
+}
+.act-calculation {
+  background: var(--surface-soft);
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+.act-choices,
+.act-question {
+  border: 0;
+  margin: 1rem 0;
+  min-width: 0;
+  padding: 0;
+}
+.act-choices legend,
+.act-question legend {
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+.act-choices button {
+  display: block;
+  margin: 0.4rem 0;
+  width: 100%;
+}
+.act-question {
+  border-top: 1px solid var(--act-line);
+  padding-top: 1rem;
+}
+.act-question label {
+  align-items: baseline;
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+}
+.act-question input,
+.act-checkbox input {
+  accent-color: var(--accent);
+}
+.act-answer {
+  background: var(--surface-soft);
+  border-radius: 9px;
+  margin: 0.7rem 0;
+  padding: 0.75rem 0.9rem;
+}
+.act-answer p {
+  margin: 0.25rem 0;
+}
+.act-action {
+  background: var(--button-bg);
+  border: 1px solid var(--button-bg);
+  border-radius: 9px;
+  color: var(--button-ink);
+  font-weight: 700 !important;
+  padding: 0.6rem 1rem;
+}
+.act-action:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.act-cards {
+  display: grid;
+  gap: 0.7rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  margin-top: 1rem;
+}
+.act-card {
+  background: var(--surface-soft);
+  border: 1px solid var(--act-line);
+  border-radius: 12px;
+  padding: 0.9rem;
+}
+.act-card > button:first-child {
+  align-items: center;
+  background: none;
+  border: 0;
+  color: var(--act-ink);
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.act-card > button:first-child span {
+  color: var(--act-accent);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.act-card p {
+  font-size: 0.9rem;
+}
+@media (max-width: 560px) {
+  .act-control-grid,
+  .act-quality-grid,
+  .act-input-grid {
+    grid-template-columns: 1fr;
+  }
+  .act-svg-node text {
+    font-size: 15px;
+  }
+}

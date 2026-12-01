@@ -1,0 +1,701 @@
+{
+  "source": "architecture/系统架构设计师教程（第2版）.pdf",
+  "source_sha256": "dad298c5a45faefff319bfcb3eb1b3e3366418a9e2bc1b78b050c8dd104e8939",
+  "physical_page_convention": "PDF 页码从 1 开始，不是零基索引",
+  "pdf_page_count": 728,
+  "toc_pages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "printed_page_offset": 15,
+  "offset_definition": "正文物理页 = 印刷阿拉伯页码 + 15；章节首页未印页码时以目录及对应扫描首页核对；不适用于前置罗马页或封底",
+  "parts": [
+    {
+      "id": "upper",
+      "title": "上篇",
+      "divider_physical": 16,
+      "start_physical": 18,
+      "end_physical": 417,
+      "start_printed": 3,
+      "end_printed": 402
+    },
+    {
+      "id": "lower",
+      "title": "下篇",
+      "divider_physical": 418,
+      "start_physical": 420,
+      "end_physical": 727,
+      "start_printed": 405,
+      "end_printed": 712
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "绪论",
+      "part": "upper",
+      "toc_physical": 6,
+      "start_printed": 3,
+      "start_physical": 18,
+      "end_printed": 23,
+      "end_physical": 38,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 2,
+      "title": "计算机系统基础知识",
+      "part": "upper",
+      "toc_physical": 6,
+      "start_printed": 24,
+      "start_physical": 39,
+      "end_printed": 104,
+      "end_physical": 119,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 3,
+      "title": "信息系统基础知识",
+      "part": "upper",
+      "toc_physical": 7,
+      "start_printed": 105,
+      "start_physical": 120,
+      "end_printed": 144,
+      "end_physical": 159,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 4,
+      "title": "信息安全技术基础知识",
+      "part": "upper",
+      "toc_physical": 7,
+      "start_printed": 145,
+      "start_physical": 160,
+      "end_printed": 174,
+      "end_physical": 189,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 5,
+      "title": "软件工程基础知识",
+      "part": "upper",
+      "toc_physical": 8,
+      "start_printed": 175,
+      "start_physical": 190,
+      "end_printed": 217,
+      "end_physical": 232,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 6,
+      "title": "数据库设计基础知识",
+      "part": "upper",
+      "toc_physical": 8,
+      "start_printed": 218,
+      "start_physical": 233,
+      "end_printed": 247,
+      "end_physical": 262,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 7,
+      "title": "系统架构设计基础知识",
+      "part": "upper",
+      "toc_physical": 8,
+      "start_printed": 248,
+      "start_physical": 263,
+      "end_printed": 270,
+      "end_physical": 285,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 8,
+      "title": "系统质量属性与架构评估",
+      "part": "upper",
+      "toc_physical": 9,
+      "start_printed": 271,
+      "start_physical": 286,
+      "end_printed": 304,
+      "end_physical": 319,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 9,
+      "title": "软件可靠性基础知识",
+      "part": "upper",
+      "toc_physical": 9,
+      "start_printed": 305,
+      "start_physical": 320,
+      "end_printed": 329,
+      "end_physical": 344,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 10,
+      "title": "软件架构的演化和维护",
+      "part": "upper",
+      "toc_physical": 10,
+      "start_printed": 330,
+      "start_physical": 345,
+      "end_printed": 368,
+      "end_physical": 383,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 11,
+      "title": "未来信息综合技术",
+      "part": "upper",
+      "toc_physical": 10,
+      "start_printed": 369,
+      "start_physical": 384,
+      "end_printed": 402,
+      "end_physical": 417,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "末页扫描核对",
+      "confidence": "high"
+    },
+    {
+      "number": 12,
+      "title": "信息系统架构设计理论与实践",
+      "part": "lower",
+      "toc_physical": 11,
+      "start_printed": 405,
+      "start_physical": 420,
+      "end_printed": 450,
+      "end_physical": 465,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 13,
+      "title": "层次式架构设计理论与实践",
+      "part": "lower",
+      "toc_physical": 11,
+      "start_printed": 451,
+      "start_physical": 466,
+      "end_printed": 481,
+      "end_physical": 496,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 14,
+      "title": "云原生架构设计理论与实践",
+      "part": "lower",
+      "toc_physical": 11,
+      "start_printed": 482,
+      "start_physical": 497,
+      "end_printed": 511,
+      "end_physical": 526,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 15,
+      "title": "面向服务架构设计理论与实践",
+      "part": "lower",
+      "toc_physical": 12,
+      "start_printed": 512,
+      "start_physical": 527,
+      "end_printed": 540,
+      "end_physical": 555,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 16,
+      "title": "嵌入式系统架构设计理论与实践",
+      "part": "lower",
+      "toc_physical": 12,
+      "start_printed": 541,
+      "start_physical": 556,
+      "end_printed": 598,
+      "end_physical": 613,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 17,
+      "title": "通信系统架构设计理论与实践",
+      "part": "lower",
+      "toc_physical": 12,
+      "start_printed": 599,
+      "start_physical": 614,
+      "end_printed": 632,
+      "end_physical": 647,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 18,
+      "title": "安全架构设计理论与实践",
+      "part": "lower",
+      "toc_physical": 13,
+      "start_printed": 633,
+      "start_physical": 648,
+      "end_printed": 675,
+      "end_physical": 690,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 19,
+      "title": "大数据架构设计理论与实践",
+      "part": "lower",
+      "toc_physical": 13,
+      "start_printed": 676,
+      "start_physical": 691,
+      "end_printed": 701,
+      "end_physical": 716,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "由下一章节首页前一页推定，未逐页核对末页",
+      "confidence": "high for start; inferred for end"
+    },
+    {
+      "number": 20,
+      "title": "系统架构设计师论文写作要点",
+      "part": "lower",
+      "toc_physical": 14,
+      "start_printed": 702,
+      "start_physical": 717,
+      "end_printed": 712,
+      "end_physical": 727,
+      "start_evidence": "目录及同编号章节首页扫描核对",
+      "end_evidence": "末页扫描核对",
+      "confidence": "high"
+    }
+  ],
+  "terminal_pages": [
+    {
+      "physical": 417,
+      "printed": 402,
+      "description": "第11章正文末页"
+    },
+    {
+      "physical": 418,
+      "printed": null,
+      "description": "下篇扉页"
+    },
+    {
+      "physical": 419,
+      "printed": null,
+      "description": "空白页（带水印）"
+    },
+    {
+      "physical": 727,
+      "printed": 712,
+      "description": "第20章正文末页"
+    },
+    {
+      "physical": 728,
+      "printed": null,
+      "description": "封底；未发现附录或参考文献作为独立尾部内容"
+    }
+  ],
+  "discrepancies": [
+    {
+      "type": "bookmark_wrong_target",
+      "number": "2.2.4",
+      "bookmark_page": 242,
+      "actual_physical": 42,
+      "actual_printed": 27,
+      "evidence": "物理第6页目录列印刷27；物理第42页页眉27及标题 2.2.4 总线；物理第242页为第6章关系运算",
+      "confidence": "high"
+    },
+    {
+      "type": "chapter_heading_punctuation_uncertain",
+      "number": "18",
+      "bookmark_title": "第18章 ．安全架构设计理论与实践",
+      "actual_title": "第18章 安全架构设计理论与实践",
+      "evidence": "物理第648页章节首页无句点；物理第13页目录章号后有一个小白点，不能确定是标点还是扫描瑕疵；书签有全角句点。",
+      "confidence": "high for body heading; uncertain for printed TOC mark"
+    },
+    {
+      "type": "bookmark_wrong_target",
+      "number": "15.2.2",
+      "bookmark_page": 514,
+      "actual_physical": 529,
+      "actual_printed": 514,
+      "actual_title": "国内SOA的发展现状与国外对比",
+      "evidence": "物理第12页印刷目录及物理第529页正文标题核对，印刷页为514；书签目标为物理第514页",
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_wrong_target",
+      "number": "15.5.1",
+      "bookmark_page": 38,
+      "actual_physical": 540,
+      "actual_printed": 525,
+      "actual_title": "文档标准化",
+      "evidence": "物理第12页印刷目录及物理第540页正文标题核对，印刷页为525；书签目标为物理第38页",
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_wrong_target",
+      "number": "17.2.2",
+      "bookmark_page": 75,
+      "actual_physical": 618,
+      "actual_printed": 603,
+      "actual_title": "广域网网络架构",
+      "evidence": "物理第13页印刷目录及物理第618页正文标题核对，印刷页为603；书签目标为物理第75页",
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_wrong_target",
+      "number": "19.6.2",
+      "bookmark_page": 694,
+      "actual_physical": 709,
+      "actual_printed": 694,
+      "actual_title": "Lambda架构在某网广告平台的应用与演进",
+      "evidence": "物理第14页印刷目录及物理第709页正文标题核对，印刷页为694；书签目标为物理第694页",
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_title_error",
+      "number": "15.5.1",
+      "bookmark_title": "文档杯准化",
+      "actual_title": "文档标准化",
+      "evidence": "物理第12页目录、物理第540页正文标题",
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_number_title_ambiguity",
+      "number": "13.4.1",
+      "bookmark_title": "13.4.15 种数据访问模式",
+      "actual_title": "5种数据访问模式",
+      "actual_physical": 479,
+      "actual_printed": 464,
+      "evidence": "目录及物理第479页正文区分小节号与标题首位数字；书签字符串无分隔，易误解析",
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_number_title_ambiguity",
+      "number": "17.5.3",
+      "bookmark_title": "17.5.35 G网络应用",
+      "actual_title": "5G网络应用",
+      "actual_physical": 646,
+      "actual_printed": 631,
+      "evidence": "目录及物理第646页正文区分小节号与标题首位数字；书签字符串无分隔，易误解析",
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_wrong_target",
+      "number": null,
+      "bookmark_title": "前言",
+      "bookmark_page": 3,
+      "actual_physical": 4,
+      "evidence": "物理第3页为内容简介和版权页，物理第4页标题为前言",
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_differs_from_printed_toc",
+      "number": "2.7",
+      "bookmark_title": "多媒体 .",
+      "bookmark_page": 102,
+      "printed_toc_title": "多媒体",
+      "printed_toc_printed_page": 87,
+      "toc_physical": 6,
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_differs_from_printed_toc",
+      "number": "2.9.3",
+      "bookmark_title": "性能设计 设计",
+      "bookmark_page": 117,
+      "printed_toc_title": "性能设计",
+      "printed_toc_printed_page": 102,
+      "toc_physical": 7,
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_differs_from_printed_toc",
+      "number": "3.1.3",
+      "bookmark_title": "信息系统的分类",
+      "bookmark_page": 121,
+      "printed_toc_title": "信息系统的分类",
+      "printed_toc_printed_page": 107,
+      "toc_physical": 7,
+      "confidence": "high",
+      "evidence": "物理第7页目录印刷107，物理第122页正文出现3.1.3；书签物理121是3.1.2"
+    },
+    {
+      "type": "bookmark_differs_from_printed_toc",
+      "number": "4.7.5",
+      "bookmark_title": "强化TCP/P堆栈以抵御拒绝服务攻击",
+      "bookmark_page": 182,
+      "printed_toc_title": "强化TCP/IP堆栈以抵御拒绝服务攻击",
+      "printed_toc_printed_page": 167,
+      "toc_physical": 8,
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_differs_from_printed_toc",
+      "number": "12.4.2",
+      "bookmark_title": "Web服务在HL7上的应用一Web服务基础实现框架",
+      "bookmark_page": 456,
+      "printed_toc_title": "Web服务在HL7上的应用——Web服务基础实现框架",
+      "printed_toc_printed_page": 441,
+      "toc_physical": 11,
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_differs_from_printed_toc",
+      "number": "13.4.3",
+      "bookmark_title": "ORM、 Hibernate与CMP20设计思想",
+      "bookmark_page": 484,
+      "printed_toc_title": "ORM、Hibernate与CMP2.0设计思想",
+      "printed_toc_printed_page": 469,
+      "toc_physical": 11,
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_differs_from_printed_toc",
+      "number": "14.3.1",
+      "bookmark_title": "容容器技术",
+      "bookmark_page": 507,
+      "printed_toc_title": "容器技术",
+      "printed_toc_printed_page": 492,
+      "toc_physical": 11,
+      "confidence": "high"
+    },
+    {
+      "type": "bookmark_differs_from_printed_toc",
+      "number": "15.10",
+      "bookmark_title": "S0A 实施的过程",
+      "bookmark_page": 551,
+      "printed_toc_title": "SOA实施的过程",
+      "printed_toc_printed_page": 536,
+      "toc_physical": 12,
+      "confidence": "high"
+    }
+  ],
+  "overrides": [
+    {
+      "number": "2.2.4",
+      "page": 42,
+      "printed_page": 27,
+      "bookmark_page": 242,
+      "reason": "印刷目录及物理第42页正文标题均为 2.2.4 总线"
+    },
+    {
+      "number": "18",
+      "title": "安全架构设计理论与实践",
+      "reason": "物理第648页正文首页无句点；目录号后小白点性质无法确定，标题按正文规范化"
+    },
+    {
+      "number": "15.2.2",
+      "page": 529,
+      "printed_page": 514,
+      "bookmark_page": 514,
+      "title": "国内SOA的发展现状与国外对比",
+      "reason": "物理第12页印刷目录及物理第529页正文标题核对，印刷页为514；书签目标为物理第514页"
+    },
+    {
+      "number": "15.5.1",
+      "page": 540,
+      "printed_page": 525,
+      "bookmark_page": 38,
+      "title": "文档标准化",
+      "reason": "物理第12页印刷目录及物理第540页正文标题核对，印刷页为525；书签目标为物理第38页"
+    },
+    {
+      "number": "17.2.2",
+      "page": 618,
+      "printed_page": 603,
+      "bookmark_page": 75,
+      "title": "广域网网络架构",
+      "reason": "物理第13页印刷目录及物理第618页正文标题核对，印刷页为603；书签目标为物理第75页"
+    },
+    {
+      "number": "19.6.2",
+      "page": 709,
+      "printed_page": 694,
+      "bookmark_page": 694,
+      "title": "Lambda架构在某网广告平台的应用与演进",
+      "reason": "物理第14页印刷目录及物理第709页正文标题核对，印刷页为694；书签目标为物理第694页"
+    },
+    {
+      "number": "13.4.1",
+      "title": "5种数据访问模式",
+      "page": 479,
+      "printed_page": 464,
+      "bookmark_raw": "13.4.15 种数据访问模式",
+      "reason": "目录及物理第479页正文区分小节号与标题首位数字；书签字符串无分隔，易误解析"
+    },
+    {
+      "number": "17.5.3",
+      "title": "5G网络应用",
+      "page": 646,
+      "printed_page": 631,
+      "bookmark_raw": "17.5.35 G网络应用",
+      "reason": "目录及物理第646页正文区分小节号与标题首位数字；书签字符串无分隔，易误解析"
+    },
+    {
+      "number": "2.7",
+      "title": "多媒体",
+      "reason": "印刷目录物理第6页"
+    },
+    {
+      "number": "2.9.3",
+      "title": "性能设计",
+      "reason": "印刷目录物理第7页"
+    },
+    {
+      "number": "3.1.3",
+      "title": "信息系统的分类",
+      "reason": "印刷目录物理第7页",
+      "page": 122,
+      "printed_page": 107,
+      "bookmark_page": 121
+    },
+    {
+      "number": "4.7.5",
+      "title": "强化TCP/IP堆栈以抵御拒绝服务攻击",
+      "reason": "印刷目录物理第8页"
+    },
+    {
+      "number": "12.4.2",
+      "title": "Web服务在HL7上的应用——Web服务基础实现框架",
+      "reason": "印刷目录物理第11页"
+    },
+    {
+      "number": "13.4.3",
+      "title": "ORM、Hibernate与CMP2.0设计思想",
+      "reason": "印刷目录物理第11页"
+    },
+    {
+      "number": "14.3.1",
+      "title": "容器技术",
+      "reason": "印刷目录物理第11页"
+    },
+    {
+      "number": "15.10",
+      "title": "SOA实施的过程",
+      "reason": "印刷目录物理第12页"
+    }
+  ],
+  "spot_checks": [
+    {
+      "kind": "body_text",
+      "physical": 235,
+      "printed": 220,
+      "label": "6.1.2 数据模型",
+      "exact_text": "数据模型的三要素是数据结构、数据操作和数据的约束条件。",
+      "confidence": "high"
+    },
+    {
+      "kind": "formula",
+      "physical": 322,
+      "printed": 307,
+      "label": "9.1.2 软件可靠性的定量描述；公式（9-1）",
+      "exact_text": "R(t)=1−F(t)",
+      "confidence": "high"
+    },
+    {
+      "kind": "formula",
+      "physical": 323,
+      "printed": 308,
+      "label": "7. 平均故障间隔时间",
+      "exact_text": "MTBF=MTTF+MTTR",
+      "confidence": "high"
+    },
+    {
+      "kind": "table",
+      "physical": 247,
+      "printed": 232,
+      "label": "表 6-2",
+      "columns": [
+        "Sno",
+        "Sname",
+        "Status",
+        "City",
+        "Pno",
+        "Qty"
+      ],
+      "sample_row": [
+        "S4",
+        "泰达",
+        "40",
+        "上海",
+        "P2",
+        "460"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kind": "quantitative_text",
+      "physical": 720,
+      "printed": 705,
+      "label": "20.2.1 论文解答步骤；1. 时间分配",
+      "entries": [
+        {
+          "label": "试题选择",
+          "minutes": 3
+        },
+        {
+          "label": "论文构思",
+          "minutes": 12
+        },
+        {
+          "label": "摘要",
+          "minutes": 15
+        },
+        {
+          "label": "正文",
+          "minutes": 80
+        },
+        {
+          "label": "检查修改",
+          "minutes": 10
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "kind": "figure",
+      "physical": 39,
+      "printed": 24,
+      "label": "图 2-1",
+      "exact_text": "典型计算机系统的组成",
+      "confidence": "high"
+    }
+  ],
+  "limitations": [
+    "页码映射和各章首页均以目录及扫描章首页核对；除第11、20章外，章末页是根据下一章起始页前一页推定，未逐个检查是否有插页。",
+    "书签差错为抽样发现，不宣称全书书签已穷举审计。",
+    "摘录为人工目视抽样基准，仅用于识别质量检查，不代表全书 OCR 质量。"
+  ]
+}
