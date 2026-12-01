@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { registerHooks } from 'node:module'
+import { manifestPath } from './course-source.mjs'
 
-const manifest = JSON.parse(readFileSync(new URL('../.cache/chapters/manifest.json', import.meta.url), 'utf8'))
+const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
 const book = {
   sha256: manifest.source.sha256,
   chapters: manifest.chapters.map(({ number, part }) => ({ number, part })),

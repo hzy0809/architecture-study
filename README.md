@@ -1,8 +1,19 @@
 # 系统架构师互动研习平台
 
-教材为本目录的《系统架构设计师教程（第2版）》。以下命令在本目录运行。
+课程基于《系统架构设计师教程（第2版）》。本私有仓库包含 20 章课程、728 页教材 OCR 全文和对应扫描图。常规启动和构建只需要 Git、Node.js 24 和 npm。
 
-首次从 GitHub 克隆后，将自备的 `系统架构设计师教程（第2版）.pdf` 放在仓库根目录，按本文「重新提取」生成教材缓存，再用 Node.js 24 执行 `npm ci` 和 `npm run build`。已有同版教材缓存时，可直接复用 `.cache/chapters/` 和可选的 `.cache/reader-scans/`。下文的离线课程链接在构建完成后可用。
+## 在另一台电脑启动
+
+用有权访问私有仓库的 GitHub 账号克隆，安装依赖后启动本地服务。
+
+```sh
+git clone https://github.com/hzy0809/architecture-study.git
+cd architecture-study
+npm ci
+npm run dev
+```
+
+在浏览器中打开终端显示的本机地址，通常是 `http://127.0.0.1:5173/`。点击「开始研习」进入课程，或点击「阅读教材」查看识别文本与扫描原图。已经克隆旧版的电脑，在仓库目录运行 `git pull --ff-only`、`npm ci`、`npm run dev` 即可。Git 获取的 [textbook/](textbook/) 已包含阅读所需文件。
 
 ## 打开课程
 
@@ -20,16 +31,11 @@
 
 主导航的「考试重点与论文框架」可切换 12 个备考章节，阅读这些章节时也有本章入口。展开术语的出现页码即可回读原文。「案例答题模板」和「项目论文提纲」分别保存各章草稿。可导出 UTF-8 空白提纲反复练习，也可导出已填写的草稿继续写作。[打开备考标签](dist/index.html#exam-7)
 
-在本目录启动开发版。
-
-```sh
-npm run dev
-```
-
-首次准备前端依赖用 `npm ci`。以下命令构建离线版并运行浏览器检查。
+运行 `npm run build` 生成离线版，也可用 `npm run preview` 通过本地 HTTP 预览。首次运行自动化浏览器检查时，用 Playwright 安装 Chromium。
 
 ```sh
 npm run build
+npx playwright install chromium
 node scripts/check-review-schedule.mjs
 node scripts/check-mastery-record.mjs
 node scripts/check-mastery-view.mjs
@@ -39,16 +45,13 @@ npm run verify:browser
 
 全书 20 章的 503 个节与小节均可研习，也可打开对应的教材扫描及 OCR 文字。[课程计划](COURSE_PLAN.md)
 
-## 查阅教材
+## 查阅教材文件
 
-- [校订目录](.cache/chapters/TOC.md)列出篇、章、节和页码。
-- [印刷目录 OCR](.cache/chapters/TOC-OCR.md)按扫描页和左右栏保留识别原文，可打开同页图像对照。
-- [表格索引](.cache/chapters/TABLES.md)按表注定位。可确定行列的表给出 Markdown，复杂版式附原图和按坐标排列的 OCR 行。
-- [章节缓存](.cache/chapters/)中的章节文件按物理页分段。每页附扫描图，便于核对表格的行列、公式上下标和图中连线。
+仓库内的[教材清单](textbook/manifest.json)记录篇、章、节、页码和校验值。[逐页 OCR](textbook/ocr.json) 与[逐页扫描图](textbook/scans/)覆盖全部物理页。在课程中从搜索结果、题解或知识卡点击页码即可阅读。
 
-## 重新提取
+## 维护教材时重新提取
 
-本工作区已在 `.venv` 安装 OCR 环境。在新机器上可用下列命令准备 Python 3.12 环境。依赖安装完成后，模型随 RapidOCR 软件包保存在本机。
+以下步骤供重新生成教材资源时使用。在 Linux 或 WSL 下，将原始 `系统架构设计师教程（第2版）.pdf` 放在仓库根目录，并准备 Python 3.12 环境。
 
 ```sh
 uv venv --python 3.12 .venv
@@ -62,10 +65,12 @@ uv pip install --python .venv/bin/python -r requirements-ocr.txt
 .venv/bin/python scripts/assemble_chapters.py --verify
 .venv/bin/python scripts/table_layout.py --verify
 .venv/bin/python scripts/verify_ocr.py
+.venv/bin/python scripts/prepare_reader_scans.py
+node scripts/refresh-textbook.mjs
 ```
 
-可选运行 `.venv/bin/python scripts/prepare_reader_scans.py` 缩小浏览器交付文件。脚本核对页面绘制方式和透明蒙版，符合条件时复用原书内嵌的 JPEG。其他页面使用 OCR 缓存中的整页渲染。Vite 构建时核对每个输出图像的摘要。
+`prepare_reader_scans.py` 核对页面绘制方式和透明蒙版，符合条件时复用原书内嵌的 JPEG。`refresh-textbook.mjs` 从本机提取结果重建 `textbook/`。更新后执行构建和浏览器检查。
 
 OCR 脚本把每个物理页写成一张图像和一份 UTF-8 JSON，保留文本、识别框、置信度及原书摘要。再次执行会核对来源、模型设置和图像摘要，接着处理缺失或损坏的页。用 `--first`、`--last` 和独立的 `--output` 可单独试跑一段。
 
-书中正文的 PDF 物理页等于印刷页加 15。封面、前言、目录和封底用物理页定位。目录校订底稿和正文抽样均绑定原书的 SHA-256。文字识别误差仍可出现在英文字母、数字、希腊字母、表格和公式中。涉及计算和出题时应核对对应扫描页。[OCR 核验结果](.cache/chapters/ocr-quality.json)
+书中正文的 PDF 物理页等于印刷页加 15。封面、前言、目录和封底用物理页定位。目录校订底稿和正文抽样均绑定原书的 SHA-256。文字识别误差仍可出现在英文字母、数字、希腊字母、表格和公式中。涉及计算和出题时应核对对应扫描页。重新提取后，维护者还可在本机查看[校订目录](.cache/chapters/TOC.md)、[表格索引](.cache/chapters/TABLES.md)和 [OCR 核验结果](.cache/chapters/ocr-quality.json)。

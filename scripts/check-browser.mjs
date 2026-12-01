@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { chromium, expect } from '@playwright/test'
-import { digest, manifestPath, root } from './course-source.mjs'
+import { digest, manifestPath, ocrPath, root } from './course-source.mjs'
 import { checkExam } from './check-exam.mjs'
 import { checkLessons } from './check-lessons.mjs'
 import { checkLearningEngine } from './check-learning-engine.mjs'
@@ -11,8 +11,62 @@ import { checkEngineeringLabs } from './check-engineering-labs.mjs'
 
 const url = pathToFileURL(join(root, 'dist/index.html')).href
 const evidence = join(root, '.cache/verification')
-const printed = JSON.parse(readFileSync(join(root, 'scripts/printed_toc_rows.json'))).rows
-const printedChapters = JSON.parse(readFileSync(join(root, 'scripts/printed_reference.json'))).chapters
+const printedToc = JSON.parse(readFileSync(join(root, 'scripts/printed_toc_rows.json'), 'utf8'))
+const printedReference = JSON.parse(readFileSync(join(root, 'scripts/printed_reference.json'), 'utf8'))
+const printed = printedToc.rows
+const printedChapters = printedReference.chapters
+const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
+const ocrPages = JSON.parse(readFileSync(ocrPath, 'utf8'))
+
+function checkBookAssets() {
+  const pageCount = printedReference.pdf_page_count
+  assert.equal(manifest.source.sha256, printedReference.source_sha256)
+  assert.equal(manifest.source.sha256, printedToc.source_sha256)
+  assert.equal(manifest.pageCount, pageCount)
+  assert.equal(manifest.pages.length, pageCount)
+  assert.equal(ocrPages.length, pageCount)
+
+  const scans = join(root, 'dist/scans')
+  const names = Array.from({ length: pageCount }, (_, index) => String(index + 1).padStart(4, '0') + '.jpg')
+  assert.deepEqual(readdirSync(scans).sort(), names, '扫描图须完整覆盖每个物理页')
+  const scanDigests = names.map((name, index) => {
+    const entry = manifest.pages[index]
+    const page = index + 1
+    const hash = digest(readFileSync(join(scans, name)))
+    assert.equal(entry.page, page)
+    assert.equal(entry.image, 'scans/' + name)
+    assert.equal(hash, entry.imageSha256, '扫描原图摘要不符：物理第 ' + page + ' 页')
+    assert.equal(ocrPages[index].page, page)
+    assert.ok(ocrPages[index].lines.length > 0, '物理第 ' + page + ' 页缺少 OCR 文本')
+    assert.equal(ocrPages[index].lines.length, entry.lineCount, '物理第 ' + page + ' 页 OCR 行数不符')
+    return [name, hash]
+  })
+
+  const ocrSha256 = digest(JSON.stringify(ocrPages.map(({ lines }) => lines)))
+  const scansSha256 = digest(JSON.stringify(scanDigests))
+  // Fingerprints measured from the original OCR output and the reader JPEGs
+  // before publication, using line arrays and [filename, hash] pairs in page order.
+  assert.equal(ocrSha256, '1f503f2688d58e56d42ade2f16617859781ea63c86df700fc96978fc65c6114f', '全书 OCR 内容摘要不符')
+  assert.equal(scansSha256, '928b8dd6938098639561501790af86d3e45116ca4b5ab58fa3895b63d7a30106', '全书扫描图摘要不符')
+  const ocrLines = ocrPages.reduce((total, { lines }) => total + lines.length, 0)
+  assert.equal(ocrLines, 31513)
+  return { physicalPages: pageCount, ocrLines, ocrSha256, scanFilesChecked: names.length, scansSha256 }
+}
+
+async function checkBookText(page) {
+  await page.goto(url + '#page-1')
+  await page.getByRole('button', { name: '识别文本', exact: true }).click()
+  for (const { page: number, lines } of ocrPages) {
+    if (number > 1) await page.goto(url + '#page-' + number)
+    const article = page.getByRole('article', { name: 'PDF 第 ' + number + ' 页识别文本', exact: true })
+    await expect(article).toBeVisible()
+    assert.deepEqual(await article.locator('p').allTextContents(), lines, '浏览器 OCR 文本不符：物理第 ' + number + ' 页')
+  }
+  await page.context().close()
+  return ocrPages.length
+}
+
+const bookAssets = checkBookAssets()
 mkdirSync(evidence, { recursive: true })
 const browser = await chromium.launch()
 const errors = []
@@ -137,23 +191,25 @@ try {
   await mobile.getByRole('link', { name: '互动实验', exact: true }).click()
   await fits(mobile)
 
-  const sha = JSON.parse(readFileSync(manifestPath, 'utf8')).source.sha256
+  bookAssets.ocrPagesOpened = await checkBookText(await offlinePage(1365, 900))
+  const sha = manifest.source.sha256
   const learningEngine = await checkLearningEngine({ offlinePage, url, evidence, sha })
   const engineering = await checkEngineeringLabs({ page: await offlinePage(1365, 900), mobile: await offlinePage(320, 840), url, evidence })
-  const examPrep = await checkExam({ page, mobile, url, evidence })
+  const examPrep = await checkExam({ page, mobile, url, evidence, printedChapters, ocrPages })
   const lessons = await checkLessons({ page: await offlinePage(1365, 900), mobile, url, evidence, printed, printedChapters })
   assert.deepEqual(errors, [], '浏览器脚本错误')
   assert.deepEqual(network, [], '离线版发起了网络请求')
   writeFileSync(join(evidence, 'browser.json'), JSON.stringify({
     entry: 'dist/index.html', offline: true, browser: browser.version(), sectionTargetsChecked: 503,
     verifiedAt: new Date().toISOString(), entrySha256: digest(readFileSync(join(root, 'dist/index.html'))),
-    bookSha256: sha,
+    bookSha256: sha, bookAssets,
     cases: ['目录与边界', '中文全文搜索', '原图', '笔记与进度恢复', '主题恢复', '键盘图示',
       '权衡点', '公式边界', '决策反馈', '测验成绩恢复', '闪卡', '移动端'],
     learningEngine, engineering, examPrep, lessons, errors, network,
   }, null, 2))
-  console.log('通过离线浏览器检查。已核对 503 个目录跳转、四类交互样例、两项工程实验、' + examPrep.chapters.length + ' 章备考与 ' +
-    lessons.chapters.reduce((sum, c) => sum + c.sections, 0) + ' 个正式课程小节。')
+  console.log('通过离线浏览器检查。已核对 503 个目录跳转、四类交互样例、两项工程实验、' + examPrep.chapters.length + ' 章备考、' +
+    lessons.chapters.reduce((sum, c) => sum + c.sections, 0) + ' 个正式课程小节，以及 ' +
+    bookAssets.physicalPages + ' 页 OCR 和扫描原图。')
 } finally {
   await browser.close()
 }

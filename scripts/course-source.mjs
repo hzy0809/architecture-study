@@ -1,14 +1,20 @@
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
-import { existsSync, readFileSync } from 'node:fs'
+import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 export const root = fileURLToPath(new URL('../', import.meta.url))
-const cache = join(root, '.cache/chapters')
-const readerScans = join(root, '.cache/reader-scans')
-export const manifestPath = join(cache, 'manifest.json')
+export const textbookDir = join(root, 'textbook')
+export const manifestPath = join(textbookDir, 'manifest.json')
+export const ocrPath = join(textbookDir, 'ocr.json')
 export const digest = (data) => createHash('sha256').update(data).digest('hex')
+
+export function readScan({ path, hash }) {
+  const bytes = readFileSync(path)
+  assert.equal(digest(bytes), hash, '教材扫描图与清单不符 ' + path)
+  return bytes
+}
 
 function normalize(text) {
   return text.normalize('NFKC').toLowerCase()
@@ -42,44 +48,47 @@ function countCoverage(terms, chapters, bodyText) {
   return counts
 }
 
-export function readCourse(terms = []) {
-  const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
-  assert.equal(manifest.validation.checkedPageCount, manifest.pageCount, '请先完成全书 OCR 和分章。')
+export function readCourse(terms = [], directory = textbookDir) {
+  const manifest = JSON.parse(readFileSync(join(directory, 'manifest.json'), 'utf8'))
+  assert.equal(manifest.version, 1, '无法识别教材资源清单版本')
+  assert.match(manifest.source.sha256, /^[a-f0-9]{64}$/u)
+  assert.ok(Number.isSafeInteger(manifest.pageCount) && manifest.pageCount > 0)
+  assert.equal(manifest.source.pageCount, manifest.pageCount)
+  assert.equal(manifest.validation.checkedPageCount, manifest.pageCount, '教材 OCR 页数不完整')
   assert.equal(manifest.pages.length, manifest.pageCount)
-  const scanManifest = join(readerScans, 'manifest.json')
-  const alternate = existsSync(scanManifest) ? JSON.parse(readFileSync(scanManifest, 'utf8')) : null
-  const originals = alternate?.source === manifest.source.sha256 ? alternate.files : {}
+
+  const data = readFileSync(join(directory, 'ocr.json'))
+  assert.equal(digest(data), manifest.ocrSha256, '教材 OCR 与清单不符')
+  const records = JSON.parse(data)
+  assert.ok(Array.isArray(records))
+  assert.equal(records.length, manifest.pageCount)
+
   const scans = new Map()
   const bodyText = []
   const pages = manifest.pages.map((entry, i) => {
     const page = i + 1
     const stem = String(page).padStart(4, '0')
     assert.equal(entry.page, page)
-    assert.equal(entry.ocr, 'pages/' + stem + '.json')
-    assert.ok(['png', 'jpg'].some(ext => entry.image === 'pages/' + stem + '.' + ext))
-    const data = readFileSync(join(cache, entry.ocr))
-    assert.equal(digest(data), entry.ocrSha256, '第 ' + page + ' 页 OCR 与清单不符')
-    const record = JSON.parse(data)
-    assert.equal(record.source_sha256, manifest.source.sha256)
+    assert.ok(['jpg', 'png'].some(ext => entry.image === `scans/${stem}.${ext}`), '教材扫描图路径无效 ' + page)
+    const record = records[i]
     assert.equal(record.page, page)
+    assert.ok(Array.isArray(record.lines) && record.lines.every(line => typeof line === 'string'))
     assert.equal(record.lines.length, entry.lineCount)
-    // In this scan, running heads and folios occupy the top 6%, above body text.
-    const bodyLines = record.lines.filter(line => line.box.reduce((sum, point) => sum + point[1], 0) / 4 >= record.height * 0.07)
-    bodyText.push(normalize(bodyLines.map(line => line.text).join('\n')))
-    const jpeg = stem + '.jpg'
-    const useJpeg = Boolean(originals[jpeg])
-    const name = useJpeg ? jpeg : entry.image.slice('pages/'.length)
-    scans.set(name, {
-      path: useJpeg ? join(readerScans, jpeg) : join(cache, entry.image),
-      hash: useJpeg ? originals[jpeg] : entry.imageSha256,
-    })
-    return { page, label: entry.label, image: 'scans/' + name, lines: record.lines.map(line => line.text) }
+    assert.ok(Array.isArray(record.headerLines) && record.headerLines.every((index, offset, indices) =>
+      Number.isInteger(index) && index >= 0 && index < entry.lineCount && (offset === 0 || index > indices[offset - 1])),
+    '教材 OCR 页眉行号无效 ' + page)
+    bodyText.push(normalize(record.lines.filter((_, index) => !record.headerLines.includes(index)).join('\n')))
+
+    const scan = { path: join(directory, entry.image), hash: entry.imageSha256 }
+    readScan(scan)
+    scans.set(entry.image.slice('scans/'.length), scan)
+    return { page, label: entry.label, image: entry.image, lines: record.lines }
   })
-  const parts = manifest.parts.map(({ id, title, start, end }) => ({ id, title, start, end }))
-  const chapters = manifest.chapters.map(({ number, title, part, start, end, printedStart, printedEnd, sections }) => ({
-    number, title, part, start, end, printedStart, printedEnd,
-    sections: sections.map(({ number, title, page, level }) => ({ number, title, page, level })),
-  }))
+  const { parts, chapters } = manifest
+  assert.equal(parts.length, manifest.validation.parts)
+  assert.equal(chapters.length, manifest.validation.chapters)
+  assert.equal(chapters.reduce((total, chapter) => total + chapter.sections.length, 0), manifest.validation.sections)
+  assert.equal(pages.reduce((total, page) => total + page.lines.length, 0), manifest.validation.ocrLines)
   const book = {
     title: manifest.source.filename.replace(/\.pdf$/i, ''),
     sha256: manifest.source.sha256, pageCount: manifest.pageCount, parts, chapters, pages,

@@ -1,0 +1,6 @@
+# The reader verifies these files against SHA-256 on every platform.
+/textbook/*.json text eol=lf
+/textbook/scans/* binary
+
+# Preserve the verified offline HTML when Git checks out on Windows.
+/index.html text eol=lf

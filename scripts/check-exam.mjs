@@ -2,27 +2,24 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { expect } from '@playwright/test'
-import { root } from './course-source.mjs'
 
 const chapters = [5, 7, 8, 9, 10, 12, 13, 14, 15, 18, 19, 20]
 const switcher = '备考章节'
 const title = '考试重点与论文框架'
 
-// Independently recount selected Chinese terms from the per-chapter Markdown,
-// which has the physical folios and recognisable running heads but no OCR boxes.
-function referencePages(terms) {
+// Use the reviewed printed chapter ranges and recognize running heads by text.
+// The production counts derive their chapter ranges and headers from the runtime data.
+function referencePages(terms, printedChapters, ocrPages) {
   const result = Object.fromEntries(terms.map(term => [term, []]))
-  for (let chapter = 1; chapter <= 20; chapter++) {
-    const path = join(root, '.cache/chapters/chapter-' + String(chapter).padStart(2, '0') + '.md')
-    const sections = readFileSync(path, 'utf8').split(/^## PDF 第 (\d+) 页/m)
-    for (let index = 1; index < sections.length; index += 2) {
-      const source = /^\x60{3}\n([\s\S]*?)\n\x60{3}$/m.exec(sections[index + 1])
-      assert.ok(source, '缺少 OCR 段落 ' + sections[index])
-      const lines = source[1].split('\n').filter((line, i) =>
+  for (const chapter of printedChapters) {
+    for (let number = chapter.start_physical; number <= chapter.end_physical; number++) {
+      const source = ocrPages[number - 1]
+      assert.equal(source.page, number)
+      const lines = source.lines.filter((line, i) =>
         i > 2 || !/^(?:第\d+章|系统架构设计师教程|[0-9]+$)/.test(line))
       const text = lines.join('').normalize('NFKC').replace(/\s+/gu, '')
       for (const term of terms) {
-        if (text.includes(term)) result[term].push(Number(sections[index]))
+        if (text.includes(term)) result[term].push(number)
       }
     }
   }
@@ -54,10 +51,10 @@ function storedStudyRecords(page) {
   })
 }
 
-export async function checkExam({ page, mobile, url, evidence }) {
+export async function checkExam({ page, mobile, url, evidence, printedChapters, ocrPages }) {
   const preserved = await storedStudyRecords(page)
   const terms = ['体系结构风格', '质量属性场景', '微服务', '访问控制', '架构风格']
-  const independent = referencePages(terms)
+  const independent = referencePages(terms, printedChapters, ocrPages)
   const checked = new Set()
   const cited = new Set([721, 722, 726])
   let conceptCount = 0

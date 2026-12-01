@@ -3,9 +3,10 @@ import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { join } from 'node:path'
 import { chromium, expect } from '@playwright/test'
+import { manifestPath } from './course-source.mjs'
 import { readSynthesisDraft, saveSynthesisDraft, synthesisEvidence, synthesisKey, synthesisMarkdown } from '../src/retention/synthesis/draft.ts'
 
-const source = JSON.parse(await readFile(new URL('../.cache/chapters/manifest.json', import.meta.url), 'utf8'))
+const source = JSON.parse(await readFile(manifestPath, 'utf8'))
 const book = {
   title: source.source.filename.replace(/\.pdf$/i, ''),
   sha256: source.source.sha256,
